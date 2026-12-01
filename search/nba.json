@@ -5405,5 +5405,46 @@
     "captchaWall": false,
     "bodySnippet": "TikTok Search For You Shop Explore Following LIVE Upload Profile More Log in Company Program Terms & Policies © 2026 TikTok #NBA The 2026-27 NBA season is officially here, so practice your form, pull on a jersey, and get ready to celebrate the best in the #NBA. Atlanta Hawks First ever to wear short"
   },
-  "emptyStreak": 0
+  "emptyStreak": 0,
+  "stale": true,
+  "staleSince": "2026-12-01T03:04:29.682Z",
+  "lastAttemptAt": "2026-12-01T03:04:29.682Z",
+  "lastAttemptDebug": {
+    "keyword": "nba",
+    "want": 120,
+    "strategies": [
+      {
+        "name": "search",
+        "url": "https://www.tiktok.com/search?q=nba",
+        "finalUrl": "https://www.tiktok.com/search?q=nba",
+        "title": "TikTok - Make Your Day",
+        "scrollRounds": 6,
+        "matchedAfter": 0,
+        "error": null
+      },
+      {
+        "name": "search-video-tab",
+        "url": "https://www.tiktok.com/search/video?q=nba",
+        "finalUrl": "https://www.tiktok.com/search/video?q=nba",
+        "title": "TikTok - Make Your Day",
+        "scrollRounds": 6,
+        "matchedAfter": 0,
+        "error": null
+      },
+      {
+        "name": "hashtag",
+        "url": "https://www.tiktok.com/tag/nba",
+        "finalUrl": "https://www.tiktok.com/tag/nba",
+        "title": "TikTok - Make Your Day",
+        "scrollRounds": 6,
+        "matchedAfter": 0,
+        "error": null
+      }
+    ],
+    "apiHits": {},
+    "fromSearchEndpoints": 0,
+    "loginWall": true,
+    "captchaWall": false,
+    "bodySnippet": "TikTok Search For You Shop Explore Following Short dramas LIVE Upload Profile More Log in Company Program Terms & Policies © 2026 TikTok Something went wrong Sorry about that! Please try again later. Refresh Log in"
+  }
 }
