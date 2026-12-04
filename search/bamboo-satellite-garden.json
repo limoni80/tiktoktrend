@@ -1121,8 +1121,8 @@
   },
   "emptyStreak": 0,
   "stale": true,
-  "staleSince": "2026-12-03T18:44:26.679Z",
-  "lastAttemptAt": "2026-12-03T18:44:26.679Z",
+  "staleSince": "2026-12-04T09:54:11.375Z",
+  "lastAttemptAt": "2026-12-04T09:54:11.375Z",
   "lastAttemptDebug": {
     "keyword": "bamboo satellite garden",
     "want": 120,
@@ -1155,7 +1155,13 @@
         "error": null
       }
     ],
-    "apiHits": {},
+    "apiHits": {
+      "/api/explore/item_list/": {
+        "calls": 2,
+        "items": 12,
+        "source": "feed"
+      }
+    },
     "fromSearchEndpoints": 0,
     "loginWall": true,
     "captchaWall": false,
