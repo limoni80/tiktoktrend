@@ -682,8 +682,8 @@
   },
   "emptyStreak": 0,
   "stale": true,
-  "staleSince": "2026-12-09T18:49:10.373Z",
-  "lastAttemptAt": "2026-12-09T18:49:10.373Z",
+  "staleSince": "2026-12-10T08:11:35.747Z",
+  "lastAttemptAt": "2026-12-10T08:11:35.747Z",
   "lastAttemptDebug": {
     "keyword": "quick chicken lunch",
     "want": 120,
@@ -718,8 +718,8 @@
     ],
     "apiHits": {
       "/api/explore/item_list/": {
-        "calls": 2,
-        "items": 13,
+        "calls": 1,
+        "items": 8,
         "source": "feed"
       }
     },
