@@ -682,8 +682,8 @@
   },
   "emptyStreak": 0,
   "stale": true,
-  "staleSince": "2026-12-11T17:58:27.851Z",
-  "lastAttemptAt": "2026-12-11T17:58:27.851Z",
+  "staleSince": "2026-12-12T09:23:15.558Z",
+  "lastAttemptAt": "2026-12-12T09:23:15.558Z",
   "lastAttemptDebug": {
     "keyword": "quick chicken lunch",
     "want": 120,
@@ -692,8 +692,8 @@
         "name": "search",
         "url": "https://www.tiktok.com/search?q=quick%20chicken%20lunch",
         "finalUrl": "https://www.tiktok.com/search?q=quick%20chicken%20lunch",
-        "title": "TikTok - Make Your Day",
-        "scrollRounds": 6,
+        "title": "Log in | TikTok",
+        "scrollRounds": 7,
         "matchedAfter": 0,
         "error": null
       },
@@ -701,8 +701,8 @@
         "name": "search-video-tab",
         "url": "https://www.tiktok.com/search/video?q=quick%20chicken%20lunch",
         "finalUrl": "https://www.tiktok.com/search/video?q=quick%20chicken%20lunch",
-        "title": "TikTok - Make Your Day",
-        "scrollRounds": 6,
+        "title": "Log in | TikTok",
+        "scrollRounds": 7,
         "matchedAfter": 0,
         "error": null
       },
@@ -717,15 +717,20 @@
       }
     ],
     "apiHits": {
-      "/api/search/general/preview/": {
+      "/api/explore/item_list/": {
         "calls": 2,
-        "items": 0,
-        "source": "search"
+        "items": 12,
+        "source": "feed"
+      },
+      "/api/recommend/item_list/": {
+        "calls": 2,
+        "items": 4,
+        "source": "feed"
       }
     },
     "fromSearchEndpoints": 0,
     "loginWall": true,
     "captchaWall": false,
-    "bodySnippet": "TikTok Search For You Explore Following LIVE Upload Profile More Log in Company Program Terms & Policies © 2026 TikTok Couldn't find this hashtag Looking for videos? Try browsing our trending creators, hashtags, and sounds. Log in"
+    "bodySnippet": "TikTok Search For You Shop Explore Following Short dramas LIVE Upload Profile More Log in Company Program Terms & Policies © 2026 TikTok Couldn't find this hashtag Looking for videos? Try browsing our trending creators, hashtags, and sounds. Log in"
   }
 }
