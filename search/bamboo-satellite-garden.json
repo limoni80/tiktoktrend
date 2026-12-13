@@ -1121,8 +1121,8 @@
   },
   "emptyStreak": 0,
   "stale": true,
-  "staleSince": "2026-12-13T01:28:53.985Z",
-  "lastAttemptAt": "2026-12-13T01:28:53.985Z",
+  "staleSince": "2026-12-13T14:57:51.594Z",
+  "lastAttemptAt": "2026-12-13T14:57:51.594Z",
   "lastAttemptDebug": {
     "keyword": "bamboo satellite garden",
     "want": 120,
@@ -1131,8 +1131,8 @@
         "name": "search",
         "url": "https://www.tiktok.com/search?q=bamboo%20satellite%20garden",
         "finalUrl": "https://www.tiktok.com/search?q=bamboo%20satellite%20garden",
-        "title": "Log in | TikTok",
-        "scrollRounds": 7,
+        "title": "TikTok - Make Your Day",
+        "scrollRounds": 6,
         "matchedAfter": 0,
         "error": null
       },
@@ -1140,8 +1140,8 @@
         "name": "search-video-tab",
         "url": "https://www.tiktok.com/search/video?q=bamboo%20satellite%20garden",
         "finalUrl": "https://www.tiktok.com/search/video?q=bamboo%20satellite%20garden",
-        "title": "Log in | TikTok",
-        "scrollRounds": 7,
+        "title": "TikTok - Make Your Day",
+        "scrollRounds": 6,
         "matchedAfter": 0,
         "error": null
       },
@@ -1157,13 +1157,8 @@
     ],
     "apiHits": {
       "/api/explore/item_list/": {
-        "calls": 2,
-        "items": 13,
-        "source": "feed"
-      },
-      "/api/recommend/item_list/": {
-        "calls": 2,
-        "items": 4,
+        "calls": 1,
+        "items": 8,
         "source": "feed"
       }
     },

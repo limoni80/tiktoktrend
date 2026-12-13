@@ -5454,5 +5454,52 @@
     "captchaWall": false,
     "bodySnippet": "TikTok Search For You Shop Explore Following Short dramas LIVE Upload Profile More Log in Company Program Terms & Policies © 2026 TikTok #origamidragon origami world Origami Dragon Tutorial #dragon #houseofthedragon #origami #origamitutorial #papercraft Origami Generation Origami Dragon (Slow Versio"
   },
-  "emptyStreak": 0
+  "emptyStreak": 0,
+  "stale": true,
+  "staleSince": "2026-12-13T15:01:18.505Z",
+  "lastAttemptAt": "2026-12-13T15:01:18.505Z",
+  "lastAttemptDebug": {
+    "keyword": "origami dragon",
+    "want": 120,
+    "strategies": [
+      {
+        "name": "search",
+        "url": "https://www.tiktok.com/search?q=origami%20dragon",
+        "finalUrl": "https://www.tiktok.com/search?q=origami%20dragon",
+        "title": "Find 'origami dragon' on TikTok | TikTok Search",
+        "scrollRounds": 7,
+        "matchedAfter": 0,
+        "error": null
+      },
+      {
+        "name": "search-video-tab",
+        "url": "https://www.tiktok.com/search/video?q=origami%20dragon",
+        "finalUrl": "https://www.tiktok.com/search/video?q=origami%20dragon",
+        "title": "TikTok - Make Your Day",
+        "scrollRounds": 6,
+        "matchedAfter": 0,
+        "error": null
+      },
+      {
+        "name": "hashtag",
+        "url": "https://www.tiktok.com/tag/origamidragon",
+        "finalUrl": "https://www.tiktok.com/tag/origamidragon",
+        "title": "TikTok - Make Your Day",
+        "scrollRounds": 6,
+        "matchedAfter": 0,
+        "error": null
+      }
+    ],
+    "apiHits": {
+      "/api/recommend/item_list/": {
+        "calls": 1,
+        "items": 2,
+        "source": "feed"
+      }
+    },
+    "fromSearchEndpoints": 0,
+    "loginWall": true,
+    "captchaWall": false,
+    "bodySnippet": "TikTok Search For You Explore Following Short dramas LIVE Upload Profile More Log in Company Program Terms & Policies © 2026 TikTok #origamidragon Log in Drag the slider to fit the puzzle Audio 202612132301559DADC922452C6DB847D1"
+  }
 }
