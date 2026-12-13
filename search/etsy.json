@@ -5295,5 +5295,52 @@
     "captchaWall": false,
     "bodySnippet": "TikTok Search For You Shop Explore Following LIVE Upload Profile More Log in Company Program Terms & Policies © 2026 TikTok #etsy CharmHausByCar Extra 20% off on Etsy orders!!! I think this is site wide but the code to enter at checkout is EXTRA20 Shay Lynn Studios How to start an Etsy Shop as a Beg"
   },
-  "emptyStreak": 0
+  "emptyStreak": 0,
+  "stale": true,
+  "staleSince": "2026-12-13T01:29:55.235Z",
+  "lastAttemptAt": "2026-12-13T01:29:55.235Z",
+  "lastAttemptDebug": {
+    "keyword": "etsy",
+    "want": 120,
+    "strategies": [
+      {
+        "name": "search",
+        "url": "https://www.tiktok.com/search?q=etsy",
+        "finalUrl": "https://www.tiktok.com/search?q=etsy",
+        "title": "Find 'etsy' on TikTok | TikTok Search",
+        "scrollRounds": 7,
+        "matchedAfter": 0,
+        "error": null
+      },
+      {
+        "name": "search-video-tab",
+        "url": "https://www.tiktok.com/search/video?q=etsy",
+        "finalUrl": "https://www.tiktok.com/search/video?q=etsy",
+        "title": "TikTok - Make Your Day",
+        "scrollRounds": 6,
+        "matchedAfter": 0,
+        "error": null
+      },
+      {
+        "name": "hashtag",
+        "url": "https://www.tiktok.com/tag/etsy",
+        "finalUrl": "https://www.tiktok.com/tag/etsy",
+        "title": "TikTok - Make Your Day",
+        "scrollRounds": 6,
+        "matchedAfter": 0,
+        "error": null
+      }
+    ],
+    "apiHits": {
+      "/api/recommend/item_list/": {
+        "calls": 1,
+        "items": 2,
+        "source": "feed"
+      }
+    },
+    "fromSearchEndpoints": 0,
+    "loginWall": true,
+    "captchaWall": false,
+    "bodySnippet": "TikTok Search For You Explore Following LIVE Upload Profile More Log in Company Program Terms & Policies © 2026 TikTok #etsy Log in Drag the slider to fit the puzzle Audio 20261213093031721B7B083FD65F8A92A9"
+  }
 }

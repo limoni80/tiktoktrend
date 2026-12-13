@@ -1398,5 +1398,46 @@
     "captchaWall": false,
     "bodySnippet": "TikTok Search For You Shop Explore Following Short dramas LIVE Upload Profile More Log in Company Program Terms & Policies © 2026 TikTok #weightloss Amelia Freya the amount of times I used to say “I’ll start Monday” or for New Years. Why not start now? I’m telling ya get one good habit that you can "
   },
-  "emptyStreak": 0
+  "emptyStreak": 0,
+  "stale": true,
+  "staleSince": "2026-12-13T01:29:56.108Z",
+  "lastAttemptAt": "2026-12-13T01:29:56.108Z",
+  "lastAttemptDebug": {
+    "keyword": "weight loss",
+    "want": 120,
+    "strategies": [
+      {
+        "name": "search",
+        "url": "https://www.tiktok.com/search?q=weight%20loss",
+        "finalUrl": "https://www.tiktok.com/search?q=weight%20loss",
+        "title": "TikTok - Make Your Day",
+        "scrollRounds": 6,
+        "matchedAfter": 0,
+        "error": null
+      },
+      {
+        "name": "search-video-tab",
+        "url": "https://www.tiktok.com/search/video?q=weight%20loss",
+        "finalUrl": "https://www.tiktok.com/search/video?q=weight%20loss",
+        "title": "TikTok - Make Your Day",
+        "scrollRounds": 6,
+        "matchedAfter": 0,
+        "error": null
+      },
+      {
+        "name": "hashtag",
+        "url": "https://www.tiktok.com/tag/weightloss",
+        "finalUrl": "https://www.tiktok.com/tag/weightloss",
+        "title": "TikTok - Make Your Day",
+        "scrollRounds": 6,
+        "matchedAfter": 0,
+        "error": null
+      }
+    ],
+    "apiHits": {},
+    "fromSearchEndpoints": 0,
+    "loginWall": true,
+    "captchaWall": false,
+    "bodySnippet": "TikTok Search For You Explore Following LIVE Upload Profile More Log in Company Program Terms & Policies © 2026 TikTok #weightloss Log in Drag the slider to fit the puzzle Audio 20261213093024F3C5C8B172955B7408F8"
+  }
 }
