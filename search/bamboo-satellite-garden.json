@@ -1121,8 +1121,8 @@
   },
   "emptyStreak": 0,
   "stale": true,
-  "staleSince": "2026-12-14T23:17:52.076Z",
-  "lastAttemptAt": "2026-12-14T23:17:52.076Z",
+  "staleSince": "2026-12-15T16:59:26.421Z",
+  "lastAttemptAt": "2026-12-15T16:59:26.421Z",
   "lastAttemptDebug": {
     "keyword": "bamboo satellite garden",
     "want": 120,
@@ -1132,7 +1132,7 @@
         "url": "https://www.tiktok.com/search?q=bamboo%20satellite%20garden",
         "finalUrl": "https://www.tiktok.com/search?q=bamboo%20satellite%20garden",
         "title": "Log in | TikTok",
-        "scrollRounds": 9,
+        "scrollRounds": 7,
         "matchedAfter": 0,
         "error": null
       },
@@ -1162,8 +1162,8 @@
         "source": "feed"
       },
       "/api/recommend/item_list/": {
-        "calls": 4,
-        "items": 6,
+        "calls": 2,
+        "items": 4,
         "source": "feed"
       }
     },
