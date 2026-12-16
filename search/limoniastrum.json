@@ -1,10 +1,10 @@
 {
   "videos": [],
-  "scanned": 5,
+  "scanned": 27,
   "hasMore": false,
   "source": "TikTok.com search · “limoniastrum” · collected by GitHub Actions",
   "keyword": "limoniastrum",
-  "fetchedAt": "2026-12-16T07:59:19.677Z",
+  "fetchedAt": "2026-12-16T18:51:47.413Z",
   "debug": {
     "keyword": "limoniastrum",
     "want": 120,
@@ -13,8 +13,8 @@
         "name": "search",
         "url": "https://www.tiktok.com/search?q=limoniastrum",
         "finalUrl": "https://www.tiktok.com/search?q=limoniastrum",
-        "title": "TikTok - Make Your Day",
-        "scrollRounds": 6,
+        "title": "Log in | TikTok",
+        "scrollRounds": 9,
         "matchedAfter": 0,
         "error": null
       },
@@ -22,8 +22,8 @@
         "name": "search-video-tab",
         "url": "https://www.tiktok.com/search/video?q=limoniastrum",
         "finalUrl": "https://www.tiktok.com/search/video?q=limoniastrum",
-        "title": "TikTok - Make Your Day",
-        "scrollRounds": 6,
+        "title": "Log in | TikTok",
+        "scrollRounds": 7,
         "matchedAfter": 0,
         "error": null
       },
@@ -31,7 +31,7 @@
         "name": "hashtag",
         "url": "https://www.tiktok.com/tag/limoniastrum",
         "finalUrl": "https://www.tiktok.com/tag/limoniastrum",
-        "title": "TikTok - Make Your Day",
+        "title": "Couldn’t find this hashtag. Visit TikTok to discover more trending creators, hashtags, and sounds.",
         "scrollRounds": 6,
         "matchedAfter": 0,
         "error": null
@@ -39,8 +39,13 @@
     ],
     "apiHits": {
       "/api/explore/item_list/": {
-        "calls": 1,
-        "items": 5,
+        "calls": 2,
+        "items": 12,
+        "source": "feed"
+      },
+      "/api/recommend/item_list/": {
+        "calls": 4,
+        "items": 15,
         "source": "feed"
       }
     },
@@ -49,5 +54,5 @@
     "captchaWall": false,
     "bodySnippet": "TikTok Search For You Shop Explore Following Short dramas LIVE Upload Profile More Log in Company Program Terms & Policies © 2026 TikTok Couldn't find this hashtag Looking for videos? Try browsing our trending creators, hashtags, and sounds. Log in"
   },
-  "emptyStreak": 282
+  "emptyStreak": 283
 }

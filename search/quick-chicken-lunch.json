@@ -682,8 +682,8 @@
   },
   "emptyStreak": 0,
   "stale": true,
-  "staleSince": "2026-12-16T07:58:49.585Z",
-  "lastAttemptAt": "2026-12-16T07:58:49.585Z",
+  "staleSince": "2026-12-16T18:51:13.955Z",
+  "lastAttemptAt": "2026-12-16T18:51:13.955Z",
   "lastAttemptDebug": {
     "keyword": "quick chicken lunch",
     "want": 120,
@@ -693,7 +693,7 @@
         "url": "https://www.tiktok.com/search?q=quick%20chicken%20lunch",
         "finalUrl": "https://www.tiktok.com/search?q=quick%20chicken%20lunch",
         "title": "Log in | TikTok",
-        "scrollRounds": 8,
+        "scrollRounds": 9,
         "matchedAfter": 0,
         "error": null
       },
@@ -724,7 +724,7 @@
       },
       "/api/recommend/item_list/": {
         "calls": 4,
-        "items": 4,
+        "items": 17,
         "source": "feed"
       }
     },
