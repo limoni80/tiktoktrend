@@ -1158,5 +1158,57 @@
     "captchaWall": false,
     "bodySnippet": "TikTok Search For You Shop Explore Following Short dramas LIVE Upload Profile More Log in Company Program Terms & Policies © 2026 TikTok #weightloss Natalie Carter I lost the weight. I regained it. And for years, I thought that meant I’d failed. Leigh Ann Healey let me help you with this typa transf"
   },
-  "emptyStreak": 0
+  "emptyStreak": 0,
+  "stale": true,
+  "staleSince": "2026-12-16T07:59:50.874Z",
+  "lastAttemptAt": "2026-12-16T07:59:50.874Z",
+  "lastAttemptDebug": {
+    "keyword": "weight loss",
+    "want": 120,
+    "strategies": [
+      {
+        "name": "search",
+        "url": "https://www.tiktok.com/search?q=weight%20loss",
+        "finalUrl": "https://www.tiktok.com/search?q=weight%20loss",
+        "title": "Find 'weight loss' on TikTok | TikTok Search",
+        "scrollRounds": 7,
+        "matchedAfter": 0,
+        "error": null
+      },
+      {
+        "name": "search-video-tab",
+        "url": "https://www.tiktok.com/search/video?q=weight%20loss",
+        "finalUrl": "https://www.tiktok.com/search/video?q=weight%20loss",
+        "title": "Log in | TikTok",
+        "scrollRounds": 9,
+        "matchedAfter": 0,
+        "error": null
+      },
+      {
+        "name": "hashtag",
+        "url": "https://www.tiktok.com/tag/weightloss",
+        "finalUrl": "https://www.tiktok.com/tag/weightloss",
+        "title": "TikTok - Make Your Day",
+        "scrollRounds": 6,
+        "matchedAfter": 0,
+        "error": null
+      }
+    ],
+    "apiHits": {
+      "/api/explore/item_list/": {
+        "calls": 1,
+        "items": 7,
+        "source": "feed"
+      },
+      "/api/recommend/item_list/": {
+        "calls": 3,
+        "items": 15,
+        "source": "feed"
+      }
+    },
+    "fromSearchEndpoints": 0,
+    "loginWall": true,
+    "captchaWall": false,
+    "bodySnippet": "TikTok Search For You Explore Following LIVE Upload Profile More Log in Company Program Terms & Policies © 2026 TikTok #weightloss Log in Drag the slider to fit the puzzle Audio 202612161600267A942F839EE0001940B4"
+  }
 }
