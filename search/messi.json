@@ -5376,5 +5376,52 @@
     "captchaWall": false,
     "bodySnippet": "TikTok Search For You Shop Explore Following Short dramas LIVE Upload Profile More Log in Company Program Terms & Policies © 2026 TikTok #messi 𝐒𝐘𝐑 | 𝐌𝐁𝐎𝐋𝐄𝐗☆ Bro Was Disgusted By His Own Goal 😭🐐 || #viraledit #lionelmessi #messi #aura #fyp Kynekr LIONEL MESSI: THE GOAT 🐐 | MESSI TRANSITI"
   },
-  "emptyStreak": 0
+  "emptyStreak": 0,
+  "stale": true,
+  "staleSince": "2026-12-17T19:17:52.718Z",
+  "lastAttemptAt": "2026-12-17T19:17:52.718Z",
+  "lastAttemptDebug": {
+    "keyword": "messi",
+    "want": 120,
+    "strategies": [
+      {
+        "name": "search",
+        "url": "https://www.tiktok.com/search?q=messi",
+        "finalUrl": "https://www.tiktok.com/search?q=messi",
+        "title": "TikTok - Make Your Day",
+        "scrollRounds": 6,
+        "matchedAfter": 0,
+        "error": null
+      },
+      {
+        "name": "search-video-tab",
+        "url": "https://www.tiktok.com/search/video?q=messi",
+        "finalUrl": "https://www.tiktok.com/search/video?q=messi",
+        "title": "TikTok - Make Your Day",
+        "scrollRounds": 6,
+        "matchedAfter": 0,
+        "error": null
+      },
+      {
+        "name": "hashtag",
+        "url": "https://www.tiktok.com/tag/messi",
+        "finalUrl": "https://www.tiktok.com/tag/messi",
+        "title": "TikTok - Make Your Day",
+        "scrollRounds": 6,
+        "matchedAfter": 0,
+        "error": null
+      }
+    ],
+    "apiHits": {
+      "/api/explore/item_list/": {
+        "calls": 1,
+        "items": 6,
+        "source": "feed"
+      }
+    },
+    "fromSearchEndpoints": 0,
+    "loginWall": true,
+    "captchaWall": false,
+    "bodySnippet": "TikTok Search For You Explore Following LIVE Upload Profile More Log in Company Program Terms & Policies © 2026 TikTok #messi Log in Drag the slider to fit the puzzle Audio 20261218031819CDD73A48FF9762B4A629"
+  }
 }

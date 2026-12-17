@@ -682,8 +682,8 @@
   },
   "emptyStreak": 0,
   "stale": true,
-  "staleSince": "2026-12-17T14:15:02.926Z",
-  "lastAttemptAt": "2026-12-17T14:15:02.926Z",
+  "staleSince": "2026-12-17T19:15:33.365Z",
+  "lastAttemptAt": "2026-12-17T19:15:33.365Z",
   "lastAttemptDebug": {
     "keyword": "quick chicken lunch",
     "want": 120,
@@ -692,8 +692,8 @@
         "name": "search",
         "url": "https://www.tiktok.com/search?q=quick%20chicken%20lunch",
         "finalUrl": "https://www.tiktok.com/search?q=quick%20chicken%20lunch",
-        "title": "TikTok - Make Your Day",
-        "scrollRounds": 6,
+        "title": "Log in | TikTok",
+        "scrollRounds": 7,
         "matchedAfter": 0,
         "error": null
       },
@@ -701,8 +701,8 @@
         "name": "search-video-tab",
         "url": "https://www.tiktok.com/search/video?q=quick%20chicken%20lunch",
         "finalUrl": "https://www.tiktok.com/search/video?q=quick%20chicken%20lunch",
-        "title": "TikTok - Make Your Day",
-        "scrollRounds": 6,
+        "title": "Log in | TikTok",
+        "scrollRounds": 7,
         "matchedAfter": 0,
         "error": null
       },
@@ -718,7 +718,12 @@
     ],
     "apiHits": {
       "/api/explore/item_list/": {
-        "calls": 1,
+        "calls": 2,
+        "items": 11,
+        "source": "feed"
+      },
+      "/api/recommend/item_list/": {
+        "calls": 2,
         "items": 6,
         "source": "feed"
       }
