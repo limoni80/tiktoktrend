@@ -5497,5 +5497,52 @@
     "captchaWall": false,
     "bodySnippet": "TikTok Search For You Shop Explore Following LIVE Upload Profile More Log in Company Program Terms & Policies © 2026 TikTok #miniaturecookingshow MiniMealz A mouthwatering seafood boil packed with juicy shrimp, crab legs, tender scallops, smoked sausage, potatoes, sweet corn, and quail eggs, all coa"
   },
-  "emptyStreak": 0
+  "emptyStreak": 0,
+  "stale": true,
+  "staleSince": "2026-12-17T07:06:56.430Z",
+  "lastAttemptAt": "2026-12-17T07:06:56.430Z",
+  "lastAttemptDebug": {
+    "keyword": "miniature cooking show",
+    "want": 120,
+    "strategies": [
+      {
+        "name": "search",
+        "url": "https://www.tiktok.com/search?q=miniature%20cooking%20show",
+        "finalUrl": "https://www.tiktok.com/search?q=miniature%20cooking%20show",
+        "title": "TikTok - Make Your Day",
+        "scrollRounds": 6,
+        "matchedAfter": 0,
+        "error": null
+      },
+      {
+        "name": "search-video-tab",
+        "url": "https://www.tiktok.com/search/video?q=miniature%20cooking%20show",
+        "finalUrl": "https://www.tiktok.com/search/video?q=miniature%20cooking%20show",
+        "title": "TikTok - Make Your Day",
+        "scrollRounds": 6,
+        "matchedAfter": 0,
+        "error": null
+      },
+      {
+        "name": "hashtag",
+        "url": "https://www.tiktok.com/tag/miniaturecookingshow",
+        "finalUrl": "https://www.tiktok.com/notfound",
+        "title": "TikTok",
+        "scrollRounds": 6,
+        "matchedAfter": 0,
+        "error": null
+      }
+    ],
+    "apiHits": {
+      "/api/explore/item_list/": {
+        "calls": 2,
+        "items": 11,
+        "source": "feed"
+      }
+    },
+    "fromSearchEndpoints": 0,
+    "loginWall": true,
+    "captchaWall": false,
+    "bodySnippet": "Watch now Dear Users, On June 29, 2020 the Govt. of India decided to block 59 apps, including TikTok. We are in the process of complying with the Government of India's directive and also working with the government to better understand the issue and explore a course of action. Ensuring the privacy a"
+  }
 }
