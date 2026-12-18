@@ -5420,5 +5420,57 @@
     "captchaWall": false,
     "bodySnippet": "TikTok Search For You Shop Explore Following Short dramas LIVE Upload Profile More Log in Company Program Terms & Policies © 2026 TikTok #chickenmealprepideas Jalalsamfit Honey BBQ Chicken & Garlic Parmesan Potatoes🍗🧀🍟 Jalalsamfit TASTIEST Grilled Chicken Alfredo Pasta Meal Prep🍗🍝🧀 Matt 🍗 Chi"
   },
-  "emptyStreak": 0
+  "emptyStreak": 0,
+  "stale": true,
+  "staleSince": "2026-12-18T23:34:03.982Z",
+  "lastAttemptAt": "2026-12-18T23:34:03.982Z",
+  "lastAttemptDebug": {
+    "keyword": "chicken meal prep ideas",
+    "want": 120,
+    "strategies": [
+      {
+        "name": "search",
+        "url": "https://www.tiktok.com/search?q=chicken%20meal%20prep%20ideas",
+        "finalUrl": "https://www.tiktok.com/search?q=chicken%20meal%20prep%20ideas",
+        "title": "Find 'chicken meal prep ideas' on TikTok | TikTok Search",
+        "scrollRounds": 7,
+        "matchedAfter": 0,
+        "error": null
+      },
+      {
+        "name": "search-video-tab",
+        "url": "https://www.tiktok.com/search/video?q=chicken%20meal%20prep%20ideas",
+        "finalUrl": "https://www.tiktok.com/search/video?q=chicken%20meal%20prep%20ideas",
+        "title": "Find 'chicken meal prep ideas' on TikTok | TikTok Search",
+        "scrollRounds": 6,
+        "matchedAfter": 0,
+        "error": null
+      },
+      {
+        "name": "hashtag",
+        "url": "https://www.tiktok.com/tag/chickenmealprepideas",
+        "finalUrl": "https://www.tiktok.com/tag/chickenmealprepideas",
+        "title": "TikTok - Make Your Day",
+        "scrollRounds": 6,
+        "matchedAfter": 0,
+        "error": null
+      }
+    ],
+    "apiHits": {
+      "/api/explore/item_list/": {
+        "calls": 1,
+        "items": 6,
+        "source": "feed"
+      },
+      "/api/recommend/item_list/": {
+        "calls": 1,
+        "items": 2,
+        "source": "feed"
+      }
+    },
+    "fromSearchEndpoints": 0,
+    "loginWall": true,
+    "captchaWall": false,
+    "bodySnippet": "TikTok Search For You Explore Following LIVE Upload Profile More Log in Company Program Terms & Policies © 2026 TikTok #chickenmealprepideas Log in Drag the slider to fit the puzzle Audio 20261219073434F9125F0513ADE979BC79"
+  }
 }
