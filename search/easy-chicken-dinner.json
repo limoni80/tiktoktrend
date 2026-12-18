@@ -5418,5 +5418,52 @@
     "captchaWall": false,
     "bodySnippet": "TikTok Search For You Shop Explore Following Short dramas LIVE Upload Profile More Log in Company Program Terms & Policies © 2026 TikTok #easychickendinner Cookin With Megg 👩🏻‍🍳 Cheesy chicken! Episode 3: Easy dinners for busy parents! @MorJasTay | momx5 this was sooooo gooood!!!! #quickdinner #e"
   },
-  "emptyStreak": 0
+  "emptyStreak": 0,
+  "stale": true,
+  "staleSince": "2026-12-18T14:56:33.624Z",
+  "lastAttemptAt": "2026-12-18T14:56:33.624Z",
+  "lastAttemptDebug": {
+    "keyword": "easy chicken dinner",
+    "want": 120,
+    "strategies": [
+      {
+        "name": "search",
+        "url": "https://www.tiktok.com/search?q=easy%20chicken%20dinner",
+        "finalUrl": "https://www.tiktok.com/search?q=easy%20chicken%20dinner",
+        "title": "Log in | TikTok",
+        "scrollRounds": 10,
+        "matchedAfter": 0,
+        "error": null
+      },
+      {
+        "name": "search-video-tab",
+        "url": "https://www.tiktok.com/search/video?q=easy%20chicken%20dinner",
+        "finalUrl": "https://www.tiktok.com/search/video?q=easy%20chicken%20dinner",
+        "title": "Log in | TikTok",
+        "scrollRounds": 7,
+        "matchedAfter": 0,
+        "error": null
+      },
+      {
+        "name": "hashtag",
+        "url": "https://www.tiktok.com/tag/easychickendinner",
+        "finalUrl": "https://www.tiktok.com/tag/easychickendinner",
+        "title": "TikTok - Make Your Day",
+        "scrollRounds": 6,
+        "matchedAfter": 0,
+        "error": null
+      }
+    ],
+    "apiHits": {
+      "/api/recommend/item_list/": {
+        "calls": 3,
+        "items": 14,
+        "source": "feed"
+      }
+    },
+    "fromSearchEndpoints": 0,
+    "loginWall": true,
+    "captchaWall": false,
+    "bodySnippet": "TikTok Search For You Explore Following LIVE Upload Profile More Log in Company Program Terms & Policies © 2026 TikTok #easychickendinner Log in Drag the slider to fit the puzzle Audio 20261218225709FFA7E9ADFF3C8E54A68C"
+  }
 }
