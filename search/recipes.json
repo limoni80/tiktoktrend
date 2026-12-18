@@ -5394,5 +5394,52 @@
     "captchaWall": false,
     "bodySnippet": "TikTok Search For You Shop Explore Following LIVE Upload Profile More Log in Company Program Terms & Policies © 2026 TikTok #recipes Share your favorite #Recipes. alexa_de My favorite way to make birria! #birria #quesabirria #tacosdebirria #cooktok #foodtok #foodtiktok #recipes SaucedUp! This is goi"
   },
-  "emptyStreak": 0
+  "emptyStreak": 0,
+  "stale": true,
+  "staleSince": "2026-12-18T02:08:45.956Z",
+  "lastAttemptAt": "2026-12-18T02:08:45.956Z",
+  "lastAttemptDebug": {
+    "keyword": "recipes",
+    "want": 120,
+    "strategies": [
+      {
+        "name": "search",
+        "url": "https://www.tiktok.com/search?q=recipes",
+        "finalUrl": "https://www.tiktok.com/search?q=recipes",
+        "title": "Log in | TikTok",
+        "scrollRounds": 10,
+        "matchedAfter": 0,
+        "error": null
+      },
+      {
+        "name": "search-video-tab",
+        "url": "https://www.tiktok.com/search/video?q=recipes",
+        "finalUrl": "https://www.tiktok.com/search/video?q=recipes",
+        "title": "Log in | TikTok",
+        "scrollRounds": 7,
+        "matchedAfter": 0,
+        "error": null
+      },
+      {
+        "name": "hashtag",
+        "url": "https://www.tiktok.com/tag/recipes",
+        "finalUrl": "https://www.tiktok.com/tag/recipes",
+        "title": "TikTok - Make Your Day",
+        "scrollRounds": 6,
+        "matchedAfter": 0,
+        "error": null
+      }
+    ],
+    "apiHits": {
+      "/api/recommend/item_list/": {
+        "calls": 3,
+        "items": 14,
+        "source": "feed"
+      }
+    },
+    "fromSearchEndpoints": 0,
+    "loginWall": true,
+    "captchaWall": false,
+    "bodySnippet": "TikTok Search For You Explore Following LIVE Upload Profile More Log in Company Program Terms & Policies © 2026 TikTok #recipes Share your favorite #Recipes. Log in Drag the slider to fit the puzzle Audio 20261218100926F7AAD678EE7D43A5E66E"
+  }
 }
