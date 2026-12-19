@@ -1,10 +1,10 @@
 {
   "videos": [],
-  "scanned": 0,
+  "scanned": 38,
   "hasMore": false,
   "source": "TikTok.com search · “limoniastrum” · collected by GitHub Actions",
   "keyword": "limoniastrum",
-  "fetchedAt": "2026-12-18T23:34:40.030Z",
+  "fetchedAt": "2026-12-19T08:31:13.700Z",
   "debug": {
     "keyword": "limoniastrum",
     "want": 120,
@@ -13,8 +13,8 @@
         "name": "search",
         "url": "https://www.tiktok.com/search?q=limoniastrum",
         "finalUrl": "https://www.tiktok.com/search?q=limoniastrum",
-        "title": "TikTok - Make Your Day",
-        "scrollRounds": 6,
+        "title": "Find 'limoniastrum' on TikTok | TikTok Search",
+        "scrollRounds": 9,
         "matchedAfter": 0,
         "error": null
       },
@@ -22,8 +22,8 @@
         "name": "search-video-tab",
         "url": "https://www.tiktok.com/search/video?q=limoniastrum",
         "finalUrl": "https://www.tiktok.com/search/video?q=limoniastrum",
-        "title": "TikTok - Make Your Day",
-        "scrollRounds": 6,
+        "title": "Log in | TikTok",
+        "scrollRounds": 9,
         "matchedAfter": 0,
         "error": null
       },
@@ -37,11 +37,22 @@
         "error": null
       }
     ],
-    "apiHits": {},
+    "apiHits": {
+      "/api/explore/item_list/": {
+        "calls": 2,
+        "items": 11,
+        "source": "feed"
+      },
+      "/api/recommend/item_list/": {
+        "calls": 6,
+        "items": 27,
+        "source": "feed"
+      }
+    },
     "fromSearchEndpoints": 0,
     "loginWall": true,
     "captchaWall": false,
     "bodySnippet": "TikTok Search For You Shop Explore Following Short dramas LIVE Upload Profile More Log in Company Program Terms & Policies © 2026 TikTok Couldn't find this hashtag Looking for videos? Try browsing our trending creators, hashtags, and sounds. Log in"
   },
-  "emptyStreak": 290
+  "emptyStreak": 291
 }
