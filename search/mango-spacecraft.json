@@ -1140,8 +1140,8 @@
   },
   "emptyStreak": 0,
   "stale": true,
-  "staleSince": "2026-12-19T14:33:53.487Z",
-  "lastAttemptAt": "2026-12-19T14:33:53.487Z",
+  "staleSince": "2026-12-19T18:45:16.301Z",
+  "lastAttemptAt": "2026-12-19T18:45:16.301Z",
   "lastAttemptDebug": {
     "keyword": "mango spacecraft",
     "want": 120,
@@ -1150,8 +1150,8 @@
         "name": "search",
         "url": "https://www.tiktok.com/search?q=mango%20spacecraft",
         "finalUrl": "https://www.tiktok.com/search?q=mango%20spacecraft",
-        "title": "TikTok - Make Your Day",
-        "scrollRounds": 6,
+        "title": "Log in | TikTok",
+        "scrollRounds": 9,
         "matchedAfter": 0,
         "error": null
       },
@@ -1159,8 +1159,8 @@
         "name": "search-video-tab",
         "url": "https://www.tiktok.com/search/video?q=mango%20spacecraft",
         "finalUrl": "https://www.tiktok.com/search/video?q=mango%20spacecraft",
-        "title": "TikTok - Make Your Day",
-        "scrollRounds": 6,
+        "title": "Log in | TikTok",
+        "scrollRounds": 7,
         "matchedAfter": 0,
         "error": null
       },
@@ -1177,7 +1177,12 @@
     "apiHits": {
       "/api/explore/item_list/": {
         "calls": 2,
-        "items": 10,
+        "items": 11,
+        "source": "feed"
+      },
+      "/api/recommend/item_list/": {
+        "calls": 4,
+        "items": 19,
         "source": "feed"
       }
     },
