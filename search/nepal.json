@@ -5330,5 +5330,52 @@
     "captchaWall": false,
     "bodySnippet": "TikTok Search For You Shop Explore Following Short dramas LIVE Upload Profile More Log in Company Program Terms & Policies © 2026 TikTok #nepal Birtamode Jhapa झापामा मदन भण्डारी राजमार्गको अवस्था बुझ्न पुगे मन्त्री सुनिल लम्साल, समस्या तत्काल समाधान गर्ने आश्वासन #foryoupageシ #birtamodejhapa #sunil"
   },
-  "emptyStreak": 0
+  "emptyStreak": 0,
+  "stale": true,
+  "staleSince": "2026-12-19T14:37:42.009Z",
+  "lastAttemptAt": "2026-12-19T14:37:42.009Z",
+  "lastAttemptDebug": {
+    "keyword": "NEPAL",
+    "want": 120,
+    "strategies": [
+      {
+        "name": "search",
+        "url": "https://www.tiktok.com/search?q=NEPAL",
+        "finalUrl": "https://www.tiktok.com/search?q=NEPAL",
+        "title": "Find 'NEPAL' on TikTok | TikTok Search",
+        "scrollRounds": 6,
+        "matchedAfter": 0,
+        "error": null
+      },
+      {
+        "name": "search-video-tab",
+        "url": "https://www.tiktok.com/search/video?q=NEPAL",
+        "finalUrl": "https://www.tiktok.com/search/video?q=NEPAL",
+        "title": "Log in | TikTok",
+        "scrollRounds": 7,
+        "matchedAfter": 0,
+        "error": null
+      },
+      {
+        "name": "hashtag",
+        "url": "https://www.tiktok.com/tag/nepal",
+        "finalUrl": "https://www.tiktok.com/tag/nepal",
+        "title": "TikTok - Make Your Day",
+        "scrollRounds": 6,
+        "matchedAfter": 0,
+        "error": null
+      }
+    ],
+    "apiHits": {
+      "/api/recommend/item_list/": {
+        "calls": 1,
+        "items": 2,
+        "source": "feed"
+      }
+    },
+    "fromSearchEndpoints": 0,
+    "loginWall": true,
+    "captchaWall": false,
+    "bodySnippet": "TikTok Search For You Explore Following LIVE Upload Profile More Log in Company Program Terms & Policies © 2026 TikTok #nepal Log in Drag the slider to fit the puzzle Audio 202612192238130D7C8A4822395A9ED65C"
+  }
 }
