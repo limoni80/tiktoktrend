@@ -5416,5 +5416,46 @@
     "captchaWall": false,
     "bodySnippet": "TikTok Search For You Shop Explore Following Short dramas LIVE Upload Profile More Log in Company Program Terms & Policies © 2026 TikTok #easychickendinner hunt4shredz 🔥 Dump & Bake Cheesy Garlic Chicken & Broccoli Rice Cookin With Megg 👩🏻‍🍳 Cheesy chicken! Episode 3: Easy dinners for busy paren"
   },
-  "emptyStreak": 0
+  "emptyStreak": 0,
+  "stale": true,
+  "staleSince": "2026-12-20T20:42:17.614Z",
+  "lastAttemptAt": "2026-12-20T20:42:17.614Z",
+  "lastAttemptDebug": {
+    "keyword": "easy chicken dinner",
+    "want": 120,
+    "strategies": [
+      {
+        "name": "search",
+        "url": "https://www.tiktok.com/search?q=easy%20chicken%20dinner",
+        "finalUrl": "https://www.tiktok.com/search?q=easy%20chicken%20dinner",
+        "title": "TikTok - Make Your Day",
+        "scrollRounds": 6,
+        "matchedAfter": 0,
+        "error": null
+      },
+      {
+        "name": "search-video-tab",
+        "url": "https://www.tiktok.com/search/video?q=easy%20chicken%20dinner",
+        "finalUrl": "https://www.tiktok.com/search/video?q=easy%20chicken%20dinner",
+        "title": "TikTok - Make Your Day",
+        "scrollRounds": 6,
+        "matchedAfter": 0,
+        "error": null
+      },
+      {
+        "name": "hashtag",
+        "url": "https://www.tiktok.com/tag/easychickendinner",
+        "finalUrl": "https://www.tiktok.com/tag/easychickendinner",
+        "title": "TikTok - Make Your Day",
+        "scrollRounds": 6,
+        "matchedAfter": 0,
+        "error": null
+      }
+    ],
+    "apiHits": {},
+    "fromSearchEndpoints": 0,
+    "loginWall": true,
+    "captchaWall": false,
+    "bodySnippet": "TikTok Search For You Explore Following LIVE Upload Profile More Log in Company Program Terms & Policies © 2026 TikTok #easychickendinner Log in Drag the slider to fit the puzzle Audio 202612210442443B86E843F6038708BF6F"
+  }
 }
