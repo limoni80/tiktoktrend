@@ -1140,8 +1140,8 @@
   },
   "emptyStreak": 0,
   "stale": true,
-  "staleSince": "2026-12-19T22:00:13.306Z",
-  "lastAttemptAt": "2026-12-19T22:00:13.306Z",
+  "staleSince": "2026-12-20T00:46:56.804Z",
+  "lastAttemptAt": "2026-12-20T00:46:56.804Z",
   "lastAttemptDebug": {
     "keyword": "mango spacecraft",
     "want": 120,
@@ -1150,8 +1150,8 @@
         "name": "search",
         "url": "https://www.tiktok.com/search?q=mango%20spacecraft",
         "finalUrl": "https://www.tiktok.com/search?q=mango%20spacecraft",
-        "title": "Log in | TikTok",
-        "scrollRounds": 7,
+        "title": "TikTok - Make Your Day",
+        "scrollRounds": 6,
         "matchedAfter": 0,
         "error": null
       },
@@ -1176,19 +1176,14 @@
     ],
     "apiHits": {
       "/api/explore/item_list/": {
-        "calls": 1,
-        "items": 7,
-        "source": "feed"
-      },
-      "/api/recommend/item_list/": {
-        "calls": 1,
-        "items": 2,
+        "calls": 2,
+        "items": 11,
         "source": "feed"
       }
     },
     "fromSearchEndpoints": 0,
     "loginWall": true,
     "captchaWall": false,
-    "bodySnippet": "TikTok Search For You Explore Following LIVE Upload Profile More Log in Company Program Terms & Policies © 2026 TikTok Couldn't find this hashtag Looking for videos? Try browsing our trending creators, hashtags, and sounds. Log in"
+    "bodySnippet": "TikTok Search For You Shop Explore Following Short dramas LIVE Upload Profile More Log in Company Program Terms & Policies © 2026 TikTok Couldn't find this hashtag Looking for videos? Try browsing our trending creators, hashtags, and sounds. Log in"
   }
 }
