@@ -1662,5 +1662,52 @@
     "captchaWall": false,
     "bodySnippet": "TikTok Search For You Shop Explore Following Short dramas LIVE Upload Profile More Log in Company Program Terms & Policies © 2026 TikTok #weightlosss It’s Buffy Definitely happy with my results especially because i battle with PCOS & other Bs! #tirzepatide #tirzepatideweightloss Focus on You, King ✅"
   },
-  "emptyStreak": 0
+  "emptyStreak": 0,
+  "stale": true,
+  "staleSince": "2026-12-20T17:12:40.416Z",
+  "lastAttemptAt": "2026-12-20T17:12:40.416Z",
+  "lastAttemptDebug": {
+    "keyword": "weight losss",
+    "want": 120,
+    "strategies": [
+      {
+        "name": "search",
+        "url": "https://www.tiktok.com/search?q=weight%20losss",
+        "finalUrl": "https://www.tiktok.com/search?q=weight%20losss",
+        "title": "Find 'weight losss' on TikTok | TikTok Search",
+        "scrollRounds": 6,
+        "matchedAfter": 0,
+        "error": null
+      },
+      {
+        "name": "search-video-tab",
+        "url": "https://www.tiktok.com/search/video?q=weight%20losss",
+        "finalUrl": "https://www.tiktok.com/search/video?q=weight%20losss",
+        "title": "Log in | TikTok",
+        "scrollRounds": 7,
+        "matchedAfter": 0,
+        "error": null
+      },
+      {
+        "name": "hashtag",
+        "url": "https://www.tiktok.com/tag/weightlosss",
+        "finalUrl": "https://www.tiktok.com/tag/weightlosss",
+        "title": "TikTok - Make Your Day",
+        "scrollRounds": 6,
+        "matchedAfter": 0,
+        "error": null
+      }
+    ],
+    "apiHits": {
+      "/api/recommend/item_list/": {
+        "calls": 1,
+        "items": 2,
+        "source": "feed"
+      }
+    },
+    "fromSearchEndpoints": 0,
+    "loginWall": true,
+    "captchaWall": false,
+    "bodySnippet": "TikTok Search For You Explore Following LIVE Upload Profile More Log in Company Program Terms & Policies © 2026 TikTok #weightlosss Log in Drag the slider to fit the puzzle Audio 202612210113216CBF833097BD0790DD8B"
+  }
 }
