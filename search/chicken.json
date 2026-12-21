@@ -5,25 +5,25 @@
       "kind": "organic",
       "url": "https://www.tiktok.com/@yusufbabapromax0/video/7721367263571496222",
       "caption": "#viral #viralvideo #likes #vegan #chicken ",
-      "thumbnailUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-useast8-p-0068-tx2/oANGDEfEDAJtrusV0QB4RqAYPMQiF3EeDjg8zn~tplv-tiktokx-origin.image?dr=9636&x-expires=1797969600&x-signature=J%2FTXf2yWkWMYVTJnsw0P3sJZsME%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+      "thumbnailUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast8-p-0068-tx2/oANGDEfEDAJtrusV0QB4RqAYPMQiF3EeDjg8zn~tplv-tiktokx-origin.image?dr=9636&x-expires=1797984000&x-signature=hRkWvgCANAztbgGXXDDYVOr9S8U%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
       "publishedAt": "2026-12-20T12:49:25.000Z",
       "durationSeconds": 73,
-      "views": 525900,
+      "views": 1000000,
       "periodViews": null,
-      "likes": 65500,
-      "comments": 811,
-      "shares": 17300,
-      "saves": 5157,
+      "likes": 124100,
+      "comments": 1467,
+      "shares": 32100,
+      "saves": 9992,
       "sourceEngagementRate": null,
       "vtr": null,
       "creator": {
         "username": "yusufbabapromax0",
         "displayName": "🏳️‍⚧️🫷☪️Yusuf🥊🫸🏳️‍🌈",
         "profileUrl": "https://www.tiktok.com/@yusufbabapromax0",
-        "avatarUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-useast8-avt-0068-tx2/12064986064c312ae2231838ffbd9d1e~tplv-tiktokx-cropcenter:100:100.jpeg?dr=9640&refresh_token=629dac67&x-expires=1797969600&x-signature=AzW86GQe4Si31scsu4bEUaL7dK4%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
-        "followers": 297,
-        "following": 355,
-        "totalLikes": 65700,
+        "avatarUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast8-avt-0068-tx2/12064986064c312ae2231838ffbd9d1e~tplv-tiktokx-cropcenter:100:100.jpeg?dr=9640&refresh_token=e5df9ddc&x-expires=1797984000&x-signature=r0NBfE3U5qcrshObhVKUdGcIjn4%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+        "followers": 459,
+        "following": 356,
+        "totalLikes": 124200,
         "country": null,
         "verified": false
       },
@@ -38,7 +38,7 @@
       "soundName": "original sound",
       "soundAuthor": "🏳️‍⚧️🫷☪️Yusuf🥊🫸🏳️‍🌈",
       "soundId": "7721367440931687198",
-      "collectedAt": "2026-12-20T20:41:31.708Z",
+      "collectedAt": "2026-12-21T00:21:28.171Z",
       "viewsPerHour": null,
       "likesPerHour": null,
       "videoFileUrl": "https://tiktoktrend.limoniastrum.workers.dev/api/media/7721367263571496222",
@@ -46,11 +46,11 @@
       "source": "TikTok.com · search · “CHICKEN”"
     }
   ],
-  "scanned": 7,
+  "scanned": 25,
   "hasMore": false,
   "source": "TikTok.com search · “CHICKEN” · collected by GitHub Actions",
   "keyword": "CHICKEN",
-  "fetchedAt": "2026-12-20T20:41:44.681Z",
+  "fetchedAt": "2026-12-21T00:21:37.730Z",
   "debug": {
     "keyword": "CHICKEN",
     "want": 120,
@@ -59,8 +59,8 @@
         "name": "search",
         "url": "https://www.tiktok.com/search?q=CHICKEN",
         "finalUrl": "https://www.tiktok.com/search?q=CHICKEN",
-        "title": "TikTok - Make Your Day",
-        "scrollRounds": 6,
+        "title": "Log in | TikTok",
+        "scrollRounds": 10,
         "matchedAfter": 0,
         "error": null
       },
@@ -68,8 +68,8 @@
         "name": "search-video-tab",
         "url": "https://www.tiktok.com/search/video?q=CHICKEN",
         "finalUrl": "https://www.tiktok.com/search/video?q=CHICKEN",
-        "title": "TikTok - Make Your Day",
-        "scrollRounds": 6,
+        "title": "Log in | TikTok",
+        "scrollRounds": 7,
         "matchedAfter": 0,
         "error": null
       },
@@ -86,7 +86,12 @@
     "apiHits": {
       "/api/explore/item_list/": {
         "calls": 1,
-        "items": 6,
+        "items": 5,
+        "source": "feed"
+      },
+      "/api/recommend/item_list/": {
+        "calls": 4,
+        "items": 19,
         "source": "feed"
       },
       "/api/challenge/item_list/": {
