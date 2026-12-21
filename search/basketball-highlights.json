@@ -5425,5 +5425,57 @@
     "captchaWall": false,
     "bodySnippet": "TikTok Search For You Shop Explore Following Short dramas LIVE Upload Profile More Log in Company Program Terms & Policies © 2026 TikTok #basketballhighlights NBA Mitch Robinson with the big alley-oop jam ‼️😤 #NBA #basketball #NBAHighlights #Dunk #Celtics user6301155218193 Buzzer‑beater wins the ga"
   },
-  "emptyStreak": 0
+  "emptyStreak": 0,
+  "stale": true,
+  "staleSince": "2026-12-21T22:58:54.692Z",
+  "lastAttemptAt": "2026-12-21T22:58:54.692Z",
+  "lastAttemptDebug": {
+    "keyword": "basketball highlights",
+    "want": 120,
+    "strategies": [
+      {
+        "name": "search",
+        "url": "https://www.tiktok.com/search?q=basketball%20highlights",
+        "finalUrl": "https://www.tiktok.com/search?q=basketball%20highlights",
+        "title": "Log in | TikTok",
+        "scrollRounds": 7,
+        "matchedAfter": 0,
+        "error": null
+      },
+      {
+        "name": "search-video-tab",
+        "url": "https://www.tiktok.com/search/video?q=basketball%20highlights",
+        "finalUrl": "https://www.tiktok.com/search/video?q=basketball%20highlights",
+        "title": "Find 'basketball highlights' on TikTok | TikTok Search",
+        "scrollRounds": 9,
+        "matchedAfter": 0,
+        "error": null
+      },
+      {
+        "name": "hashtag",
+        "url": "https://www.tiktok.com/tag/basketballhighlights",
+        "finalUrl": "https://www.tiktok.com/tag/basketballhighlights",
+        "title": "TikTok - Make Your Day",
+        "scrollRounds": 6,
+        "matchedAfter": 0,
+        "error": null
+      }
+    ],
+    "apiHits": {
+      "/api/explore/item_list/": {
+        "calls": 1,
+        "items": 8,
+        "source": "feed"
+      },
+      "/api/recommend/item_list/": {
+        "calls": 3,
+        "items": 15,
+        "source": "feed"
+      }
+    },
+    "fromSearchEndpoints": 0,
+    "loginWall": true,
+    "captchaWall": false,
+    "bodySnippet": "TikTok Search For You Explore Following LIVE Upload Profile More Log in Company Program Terms & Policies © 2026 TikTok #basketballhighlights Log in Drag the slider to fit the puzzle Audio 20261222065934AC713872AAEC4A3EB29A"
+  }
 }
