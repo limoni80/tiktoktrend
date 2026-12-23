@@ -5545,5 +5545,52 @@
     "captchaWall": false,
     "bodySnippet": "TikTok Search For You Shop Explore Following Short dramas LIVE Upload Profile More Log in Company Program Terms & Policies © 2026 TikTok #aquariumcleaning Aaron 7 Plants That Keep Your Aquarium Clean Without Any Work Ottawa Aquarium Maintenance Guppy Tank Rescue - Aquarium Makeover Iryna Yukhman A l"
   },
-  "emptyStreak": 0
+  "emptyStreak": 0,
+  "stale": true,
+  "staleSince": "2026-12-23T10:53:35.603Z",
+  "lastAttemptAt": "2026-12-23T10:53:35.603Z",
+  "lastAttemptDebug": {
+    "keyword": "aquarium cleaning",
+    "want": 120,
+    "strategies": [
+      {
+        "name": "search",
+        "url": "https://www.tiktok.com/search?q=aquarium%20cleaning",
+        "finalUrl": "https://www.tiktok.com/search?q=aquarium%20cleaning",
+        "title": "Log in | TikTok",
+        "scrollRounds": 7,
+        "matchedAfter": 0,
+        "error": null
+      },
+      {
+        "name": "search-video-tab",
+        "url": "https://www.tiktok.com/search/video?q=aquarium%20cleaning",
+        "finalUrl": "https://www.tiktok.com/search/video?q=aquarium%20cleaning",
+        "title": "Log in | TikTok",
+        "scrollRounds": 10,
+        "matchedAfter": 0,
+        "error": null
+      },
+      {
+        "name": "hashtag",
+        "url": "https://www.tiktok.com/tag/aquariumcleaning",
+        "finalUrl": "https://www.tiktok.com/tag/aquariumcleaning",
+        "title": "TikTok - Make Your Day",
+        "scrollRounds": 6,
+        "matchedAfter": 0,
+        "error": null
+      }
+    ],
+    "apiHits": {
+      "/api/recommend/item_list/": {
+        "calls": 3,
+        "items": 15,
+        "source": "feed"
+      }
+    },
+    "fromSearchEndpoints": 0,
+    "loginWall": true,
+    "captchaWall": false,
+    "bodySnippet": "TikTok Search For You Explore Following LIVE Upload Profile More Log in Company Program Terms & Policies © 2026 TikTok #aquariumcleaning Log in Drag the slider to fit the puzzle Audio 202612231854138D03D2550A181BD81568"
+  }
 }
