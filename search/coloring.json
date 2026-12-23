@@ -5494,5 +5494,46 @@
     "captchaWall": false,
     "bodySnippet": "TikTok Search For You Shop Explore Following Short dramas LIVE Upload Profile More Log in Company Program Terms & Policies © 2026 TikTok #coloring Kennacolors I am loving everything about this one… everything used can be found in my showcase + Amazon storefront! #colorwithme #coloringtutorial #color"
   },
-  "emptyStreak": 0
+  "emptyStreak": 0,
+  "stale": true,
+  "staleSince": "2026-12-23T03:39:36.957Z",
+  "lastAttemptAt": "2026-12-23T03:39:36.957Z",
+  "lastAttemptDebug": {
+    "keyword": "coloring",
+    "want": 120,
+    "strategies": [
+      {
+        "name": "search",
+        "url": "https://www.tiktok.com/search?q=coloring",
+        "finalUrl": "https://www.tiktok.com/search?q=coloring",
+        "title": "TikTok - Make Your Day",
+        "scrollRounds": 6,
+        "matchedAfter": 0,
+        "error": null
+      },
+      {
+        "name": "search-video-tab",
+        "url": "https://www.tiktok.com/search/video?q=coloring",
+        "finalUrl": "https://www.tiktok.com/search/video?q=coloring",
+        "title": "TikTok - Make Your Day",
+        "scrollRounds": 6,
+        "matchedAfter": 0,
+        "error": null
+      },
+      {
+        "name": "hashtag",
+        "url": "https://www.tiktok.com/tag/coloring",
+        "finalUrl": "https://www.tiktok.com/tag/coloring",
+        "title": "TikTok - Make Your Day",
+        "scrollRounds": 6,
+        "matchedAfter": 0,
+        "error": null
+      }
+    ],
+    "apiHits": {},
+    "fromSearchEndpoints": 0,
+    "loginWall": true,
+    "captchaWall": false,
+    "bodySnippet": "TikTok Search For You Explore Following Short dramas LIVE Upload Profile More Log in Company Program Terms & Policies © 2026 TikTok #coloring Log in Drag the slider to fit the puzzle Audio 20261223114007FFCC37B696BD56B9ADCF"
+  }
 }
