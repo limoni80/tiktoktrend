@@ -5306,5 +5306,57 @@
     "captchaWall": false,
     "bodySnippet": "TikTok Search For You Shop Explore Following Short dramas LIVE Upload Profile More Log in Company Program Terms & Policies © 2026 TikTok #macbook Kevin Finds MacBook Air live sale. #tiktoklive #livehighlights mike.banh 3 MacBook Apps You'll Actually Use🔥 brooksandmegan find the guide with my tut pi"
   },
-  "emptyStreak": 0
+  "emptyStreak": 0,
+  "stale": true,
+  "staleSince": "2026-12-24T03:09:25.164Z",
+  "lastAttemptAt": "2026-12-24T03:09:25.164Z",
+  "lastAttemptDebug": {
+    "keyword": "MACBOOK",
+    "want": 120,
+    "strategies": [
+      {
+        "name": "search",
+        "url": "https://www.tiktok.com/search?q=MACBOOK",
+        "finalUrl": "https://www.tiktok.com/search?q=MACBOOK",
+        "title": "Log in | TikTok",
+        "scrollRounds": 7,
+        "matchedAfter": 0,
+        "error": null
+      },
+      {
+        "name": "search-video-tab",
+        "url": "https://www.tiktok.com/search/video?q=MACBOOK",
+        "finalUrl": "https://www.tiktok.com/search/video?q=MACBOOK",
+        "title": "Log in | TikTok",
+        "scrollRounds": 9,
+        "matchedAfter": 0,
+        "error": null
+      },
+      {
+        "name": "hashtag",
+        "url": "https://www.tiktok.com/tag/macbook",
+        "finalUrl": "https://www.tiktok.com/tag/macbook",
+        "title": "# | TikTok",
+        "scrollRounds": 6,
+        "matchedAfter": 0,
+        "error": null
+      }
+    ],
+    "apiHits": {
+      "/api/explore/item_list/": {
+        "calls": 2,
+        "items": 11,
+        "source": "feed"
+      },
+      "/api/recommend/item_list/": {
+        "calls": 3,
+        "items": 12,
+        "source": "feed"
+      }
+    },
+    "fromSearchEndpoints": 0,
+    "loginWall": true,
+    "captchaWall": false,
+    "bodySnippet": "TikTok Search For You Shop Explore Following Short dramas LIVE Upload Profile More Log in Company Program Terms & Policies © 2026 TikTok Page not available Looking for videos? Try browsing our trending creators, hashtags, and sounds. Log in"
+  }
 }
