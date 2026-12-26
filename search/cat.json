@@ -146,8 +146,8 @@
   },
   "emptyStreak": 0,
   "stale": true,
-  "staleSince": "2026-12-26T09:00:17.753Z",
-  "lastAttemptAt": "2026-12-26T09:00:17.753Z",
+  "staleSince": "2026-12-26T15:38:25.564Z",
+  "lastAttemptAt": "2026-12-26T15:38:25.564Z",
   "lastAttemptDebug": {
     "keyword": "cat",
     "want": 120,
@@ -182,8 +182,8 @@
     ],
     "apiHits": {
       "/api/explore/item_list/": {
-        "calls": 1,
-        "items": 5,
+        "calls": 2,
+        "items": 11,
         "source": "feed"
       },
       "/api/challenge/item_list/": {
