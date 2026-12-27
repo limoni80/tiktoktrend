@@ -1,9 +1,64 @@
 {
-  "generatedAt": "2026-12-27T02:55:32.309Z",
-  "startedAt": "2026-12-27T02:52:57.078Z",
+  "generatedAt": "2026-12-27T10:04:32.815Z",
+  "startedAt": "2026-12-27T10:02:55.948Z",
   "repo": "limoni80/tiktoktrend",
-  "runUrl": "https://github.com/limoni80/tiktoktrend/actions/runs/52046533780",
+  "runUrl": "https://github.com/limoni80/tiktoktrend/actions/runs/52091950064",
   "entries": [
+    {
+      "kind": "search",
+      "file": "search/ai-tools.json",
+      "keyword": "ai tools",
+      "slug": "ai-tools",
+      "status": "ok",
+      "count": 120,
+      "emptyStreak": 0,
+      "updatedAt": "2026-12-27T10:03:41.349Z",
+      "lastSuccessAt": "2026-12-27T10:03:41.349Z"
+    },
+    {
+      "kind": "search",
+      "file": "search/skincare.json",
+      "keyword": "skincare",
+      "slug": "skincare",
+      "status": "ok",
+      "count": 120,
+      "emptyStreak": 0,
+      "updatedAt": "2026-12-27T10:03:40.071Z",
+      "lastSuccessAt": "2026-12-27T10:03:40.071Z"
+    },
+    {
+      "kind": "search",
+      "file": "search/trump.json",
+      "keyword": "trump",
+      "slug": "trump",
+      "status": "ok",
+      "count": 120,
+      "emptyStreak": 0,
+      "updatedAt": "2026-12-27T10:03:37.337Z",
+      "lastSuccessAt": "2026-12-27T10:03:37.337Z"
+    },
+    {
+      "kind": "search",
+      "file": "search/dropshipping.json",
+      "keyword": "dropshipping",
+      "slug": "dropshipping",
+      "status": "ok",
+      "count": 120,
+      "emptyStreak": 0,
+      "updatedAt": "2026-12-27T10:03:34.618Z",
+      "lastSuccessAt": "2026-12-27T10:03:34.618Z"
+    },
+    {
+      "kind": "search",
+      "file": "search/morocco.json",
+      "keyword": "morocco",
+      "slug": "morocco",
+      "status": "ok",
+      "count": 120,
+      "emptyStreak": 0,
+      "updatedAt": "2026-12-27T10:03:29.912Z",
+      "lastSuccessAt": "2026-12-27T10:03:29.912Z"
+    },
     {
       "kind": "search",
       "file": "search/origami-dragon.json",
@@ -237,17 +292,6 @@
     },
     {
       "kind": "search",
-      "file": "search/ai-tools.json",
-      "keyword": "ai tools",
-      "slug": "ai-tools",
-      "status": "ok",
-      "count": 120,
-      "emptyStreak": 0,
-      "updatedAt": "2026-12-27T02:51:56.271Z",
-      "lastSuccessAt": "2026-12-27T02:51:56.271Z"
-    },
-    {
-      "kind": "search",
       "file": "search/viral.json",
       "keyword": "Viral",
       "slug": "viral",
@@ -292,17 +336,6 @@
     },
     {
       "kind": "search",
-      "file": "search/morocco.json",
-      "keyword": "morocco",
-      "slug": "morocco",
-      "status": "ok",
-      "count": 120,
-      "emptyStreak": 0,
-      "updatedAt": "2026-12-27T02:51:46.374Z",
-      "lastSuccessAt": "2026-12-27T02:51:46.374Z"
-    },
-    {
-      "kind": "search",
       "file": "search/rigragi.json",
       "keyword": "RIGRAGI",
       "slug": "rigragi",
@@ -322,17 +355,6 @@
       "emptyStreak": 0,
       "updatedAt": "2026-12-27T02:51:43.208Z",
       "lastSuccessAt": "2026-12-27T02:51:43.208Z"
-    },
-    {
-      "kind": "search",
-      "file": "search/trump.json",
-      "keyword": "trump",
-      "slug": "trump",
-      "status": "ok",
-      "count": 120,
-      "emptyStreak": 0,
-      "updatedAt": "2026-12-27T02:51:41.493Z",
-      "lastSuccessAt": "2026-12-27T02:51:41.493Z"
     },
     {
       "kind": "search",
@@ -399,28 +421,6 @@
       "emptyStreak": 0,
       "updatedAt": "2026-12-27T02:50:43.809Z",
       "lastSuccessAt": "2026-12-27T02:50:43.809Z"
-    },
-    {
-      "kind": "search",
-      "file": "search/skincare.json",
-      "keyword": "skincare",
-      "slug": "skincare",
-      "status": "ok",
-      "count": 120,
-      "emptyStreak": 0,
-      "updatedAt": "2026-12-27T02:50:42.943Z",
-      "lastSuccessAt": "2026-12-27T02:50:42.943Z"
-    },
-    {
-      "kind": "search",
-      "file": "search/dropshipping.json",
-      "keyword": "dropshipping",
-      "slug": "dropshipping",
-      "status": "ok",
-      "count": 120,
-      "emptyStreak": 0,
-      "updatedAt": "2026-12-27T02:50:37.670Z",
-      "lastSuccessAt": "2026-12-27T02:50:37.670Z"
     },
     {
       "kind": "search",
@@ -662,6 +662,41 @@
   ],
   "keywords": [
     {
+      "keyword": "ai tools",
+      "slug": "ai-tools",
+      "status": "ok",
+      "count": 120,
+      "updatedAt": "2026-12-27T10:03:41.349Z"
+    },
+    {
+      "keyword": "skincare",
+      "slug": "skincare",
+      "status": "ok",
+      "count": 120,
+      "updatedAt": "2026-12-27T10:03:40.071Z"
+    },
+    {
+      "keyword": "trump",
+      "slug": "trump",
+      "status": "ok",
+      "count": 120,
+      "updatedAt": "2026-12-27T10:03:37.337Z"
+    },
+    {
+      "keyword": "dropshipping",
+      "slug": "dropshipping",
+      "status": "ok",
+      "count": 120,
+      "updatedAt": "2026-12-27T10:03:34.618Z"
+    },
+    {
+      "keyword": "morocco",
+      "slug": "morocco",
+      "status": "ok",
+      "count": 120,
+      "updatedAt": "2026-12-27T10:03:29.912Z"
+    },
+    {
       "keyword": "origami dragon",
       "slug": "origami-dragon",
       "status": "ok",
@@ -809,13 +844,6 @@
       "updatedAt": "2026-12-27T02:52:02.842Z"
     },
     {
-      "keyword": "ai tools",
-      "slug": "ai-tools",
-      "status": "ok",
-      "count": 120,
-      "updatedAt": "2026-12-27T02:51:56.271Z"
-    },
-    {
       "keyword": "Viral",
       "slug": "viral",
       "status": "ok",
@@ -844,13 +872,6 @@
       "updatedAt": "2026-12-27T02:51:48.838Z"
     },
     {
-      "keyword": "morocco",
-      "slug": "morocco",
-      "status": "ok",
-      "count": 120,
-      "updatedAt": "2026-12-27T02:51:46.374Z"
-    },
-    {
       "keyword": "RIGRAGI",
       "slug": "rigragi",
       "status": "ok",
@@ -863,13 +884,6 @@
       "status": "ok",
       "count": 2,
       "updatedAt": "2026-12-27T02:51:43.208Z"
-    },
-    {
-      "keyword": "trump",
-      "slug": "trump",
-      "status": "ok",
-      "count": 120,
-      "updatedAt": "2026-12-27T02:51:41.493Z"
     },
     {
       "keyword": "easy chicken dinner",
@@ -912,20 +926,6 @@
       "status": "ok",
       "count": 120,
       "updatedAt": "2026-12-27T02:50:43.809Z"
-    },
-    {
-      "keyword": "skincare",
-      "slug": "skincare",
-      "status": "ok",
-      "count": 120,
-      "updatedAt": "2026-12-27T02:50:42.943Z"
-    },
-    {
-      "keyword": "dropshipping",
-      "slug": "dropshipping",
-      "status": "ok",
-      "count": 120,
-      "updatedAt": "2026-12-27T02:50:37.670Z"
     },
     {
       "keyword": "wooden robot",
