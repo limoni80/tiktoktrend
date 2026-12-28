@@ -5493,5 +5493,52 @@
     "captchaWall": false,
     "bodySnippet": "TikTok Search For You Shop Explore Following Short dramas LIVE Upload Profile More Log in Company Program Terms & Policies © 2026 TikTok #miniaturecookingshow MINIATURE CUSINA Kneading real micro dough and rolling a miniature Burrito entirely from scratch inside our tiny kitchen! 🤯🌯🔥 Yummy Cakes "
   },
-  "emptyStreak": 0
+  "emptyStreak": 0,
+  "stale": true,
+  "staleSince": "2026-12-28T19:58:40.986Z",
+  "lastAttemptAt": "2026-12-28T19:58:40.986Z",
+  "lastAttemptDebug": {
+    "keyword": "miniature cooking show",
+    "want": 120,
+    "strategies": [
+      {
+        "name": "search",
+        "url": "https://www.tiktok.com/search?q=miniature%20cooking%20show",
+        "finalUrl": "https://www.tiktok.com/search?q=miniature%20cooking%20show",
+        "title": "TikTok - Make Your Day",
+        "scrollRounds": 6,
+        "matchedAfter": 0,
+        "error": null
+      },
+      {
+        "name": "search-video-tab",
+        "url": "https://www.tiktok.com/search/video?q=miniature%20cooking%20show",
+        "finalUrl": "https://www.tiktok.com/search/video?q=miniature%20cooking%20show",
+        "title": "TikTok - Make Your Day",
+        "scrollRounds": 6,
+        "matchedAfter": 0,
+        "error": null
+      },
+      {
+        "name": "hashtag",
+        "url": "https://www.tiktok.com/tag/miniaturecookingshow",
+        "finalUrl": "https://www.tiktok.com/tag/miniaturecookingshow",
+        "title": "TikTok - Make Your Day",
+        "scrollRounds": 6,
+        "matchedAfter": 0,
+        "error": null
+      }
+    ],
+    "apiHits": {
+      "/api/search/general/preview/": {
+        "calls": 2,
+        "items": 0,
+        "source": "search"
+      }
+    },
+    "fromSearchEndpoints": 0,
+    "loginWall": true,
+    "captchaWall": false,
+    "bodySnippet": "TikTok Search For You Explore Following Short dramas LIVE Upload Profile More Log in Company Program Terms & Policies © 2026 TikTok #miniaturecookingshow Log in Drag the slider to fit the puzzle Audio 2026122903590933851A9C54688E1F49A8"
+  }
 }
