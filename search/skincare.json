@@ -5354,5 +5354,57 @@
     "captchaWall": false,
     "bodySnippet": "TikTok Search For You Shop Explore Following Short dramas LIVE Upload Profile More Log in Company Program Terms & Policies © 2026 TikTok #skincare From routines to glow ups, discover how the skincare community on TikTok keeps their skin cared for. jane part 1/4! this year was truly such a transforma"
   },
-  "emptyStreak": 0
+  "emptyStreak": 0,
+  "stale": true,
+  "staleSince": "2026-12-29T02:57:19.526Z",
+  "lastAttemptAt": "2026-12-29T02:57:19.526Z",
+  "lastAttemptDebug": {
+    "keyword": "skincare",
+    "want": 120,
+    "strategies": [
+      {
+        "name": "search",
+        "url": "https://www.tiktok.com/search?q=skincare",
+        "finalUrl": "https://www.tiktok.com/search?q=skincare",
+        "title": "TikTok - Make Your Day",
+        "scrollRounds": 6,
+        "matchedAfter": 0,
+        "error": null
+      },
+      {
+        "name": "search-video-tab",
+        "url": "https://www.tiktok.com/search/video?q=skincare",
+        "finalUrl": "https://www.tiktok.com/search/video?q=skincare",
+        "title": "TikTok - Make Your Day",
+        "scrollRounds": 6,
+        "matchedAfter": 0,
+        "error": null
+      },
+      {
+        "name": "hashtag",
+        "url": "https://www.tiktok.com/tag/skincare",
+        "finalUrl": "https://www.tiktok.com/tag/skincare",
+        "title": "TikTok - Make Your Day",
+        "scrollRounds": 6,
+        "matchedAfter": 0,
+        "error": null
+      }
+    ],
+    "apiHits": {
+      "/api/explore/item_list/": {
+        "calls": 1,
+        "items": 6,
+        "source": "feed"
+      },
+      "/api/challenge/item_list/": {
+        "calls": 1,
+        "items": 0,
+        "source": "search"
+      }
+    },
+    "fromSearchEndpoints": 0,
+    "loginWall": true,
+    "captchaWall": false,
+    "bodySnippet": "TikTok Search For You Shop Explore Following Short dramas LIVE Upload Profile More Log in Company Program Terms & Policies © 2026 TikTok #skincare From routines to glow ups, discover how the skincare community on TikTok keeps their skin cared for. Page not available Looking for videos? Try browsing "
+  }
 }
