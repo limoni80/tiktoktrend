@@ -1140,8 +1140,8 @@
   },
   "emptyStreak": 0,
   "stale": true,
-  "staleSince": "2026-12-29T18:43:29.209Z",
-  "lastAttemptAt": "2026-12-29T18:43:29.209Z",
+  "staleSince": "2026-12-30T00:24:17.252Z",
+  "lastAttemptAt": "2026-12-30T00:24:17.252Z",
   "lastAttemptDebug": {
     "keyword": "mango spacecraft",
     "want": 120,
@@ -1176,8 +1176,8 @@
     ],
     "apiHits": {
       "/api/explore/item_list/": {
-        "calls": 2,
-        "items": 11,
+        "calls": 1,
+        "items": 5,
         "source": "feed"
       }
     },
