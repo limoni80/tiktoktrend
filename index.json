@@ -1,9 +1,20 @@
 {
-  "generatedAt": "2026-12-30T21:44:05.949Z",
-  "startedAt": "2026-12-30T21:41:32.316Z",
+  "generatedAt": "2026-12-31T02:34:40.815Z",
+  "startedAt": "2026-12-31T02:31:18.451Z",
   "repo": "limoni80/tiktoktrend",
-  "runUrl": "https://github.com/limoni80/tiktoktrend/actions/runs/52845052883",
+  "runUrl": "https://github.com/limoni80/tiktoktrend/actions/runs/52886341186",
   "entries": [
+    {
+      "kind": "search",
+      "file": "search/landscaping.json",
+      "keyword": "landscaping",
+      "slug": "landscaping",
+      "status": "ok",
+      "count": 112,
+      "emptyStreak": 0,
+      "updatedAt": "2026-12-31T02:33:31.431Z",
+      "lastSuccessAt": "2026-12-31T02:33:31.431Z"
+    },
     {
       "kind": "search",
       "file": "search/ufc.json",
@@ -12,52 +23,8 @@
       "status": "ok",
       "count": 120,
       "emptyStreak": 0,
-      "updatedAt": "2026-12-30T21:43:12.140Z",
-      "lastSuccessAt": "2026-12-30T21:43:12.140Z"
-    },
-    {
-      "kind": "search",
-      "file": "search/origami-dragon.json",
-      "keyword": "origami dragon",
-      "slug": "origami-dragon",
-      "status": "ok",
-      "count": 120,
-      "emptyStreak": 0,
-      "updatedAt": "2026-12-30T21:43:07.655Z",
-      "lastSuccessAt": "2026-12-30T21:43:07.655Z"
-    },
-    {
-      "kind": "search",
-      "file": "search/landscaping.json",
-      "keyword": "landscaping",
-      "slug": "landscaping",
-      "status": "ok",
-      "count": 120,
-      "emptyStreak": 0,
-      "updatedAt": "2026-12-30T21:42:46.730Z",
-      "lastSuccessAt": "2026-12-30T21:42:46.730Z"
-    },
-    {
-      "kind": "search",
-      "file": "search/animal.json",
-      "keyword": "Animal",
-      "slug": "animal",
-      "status": "ok",
-      "count": 120,
-      "emptyStreak": 0,
-      "updatedAt": "2026-12-30T21:42:35.726Z",
-      "lastSuccessAt": "2026-12-30T21:42:35.726Z"
-    },
-    {
-      "kind": "search",
-      "file": "search/palaestine.json",
-      "keyword": "PALAESTINE",
-      "slug": "palaestine",
-      "status": "ok",
-      "count": 120,
-      "emptyStreak": 0,
-      "updatedAt": "2026-12-30T21:42:33.791Z",
-      "lastSuccessAt": "2026-12-30T21:42:33.791Z"
+      "updatedAt": "2026-12-31T02:32:55.483Z",
+      "lastSuccessAt": "2026-12-31T02:32:55.483Z"
     },
     {
       "kind": "search",
@@ -65,65 +32,10 @@
       "keyword": "USA",
       "slug": "usa",
       "status": "ok",
-      "count": 9,
+      "count": 40,
       "emptyStreak": 0,
-      "updatedAt": "2026-12-30T21:42:18.004Z",
-      "lastSuccessAt": "2026-12-30T21:42:18.004Z"
-    },
-    {
-      "kind": "search",
-      "file": "search/tigre.json",
-      "keyword": "tigre",
-      "slug": "tigre",
-      "status": "ok",
-      "count": 120,
-      "emptyStreak": 0,
-      "updatedAt": "2026-12-30T21:42:09.468Z",
-      "lastSuccessAt": "2026-12-30T21:42:09.468Z"
-    },
-    {
-      "kind": "search",
-      "file": "search/planner.json",
-      "keyword": "planner",
-      "slug": "planner",
-      "status": "ok",
-      "count": 120,
-      "emptyStreak": 0,
-      "updatedAt": "2026-12-30T21:42:06.184Z",
-      "lastSuccessAt": "2026-12-30T21:42:06.184Z"
-    },
-    {
-      "kind": "search",
-      "file": "search/chocolat.json",
-      "keyword": "chocolat",
-      "slug": "chocolat",
-      "status": "ok",
-      "count": 120,
-      "emptyStreak": 0,
-      "updatedAt": "2026-12-30T21:42:04.841Z",
-      "lastSuccessAt": "2026-12-30T21:42:04.841Z"
-    },
-    {
-      "kind": "search",
-      "file": "search/football.json",
-      "keyword": "football",
-      "slug": "football",
-      "status": "ok",
-      "count": 120,
-      "emptyStreak": 0,
-      "updatedAt": "2026-12-30T21:42:04.671Z",
-      "lastSuccessAt": "2026-12-30T21:42:04.671Z"
-    },
-    {
-      "kind": "search",
-      "file": "search/ronaldo.json",
-      "keyword": "ronaldo",
-      "slug": "ronaldo",
-      "status": "ok",
-      "count": 120,
-      "emptyStreak": 0,
-      "updatedAt": "2026-12-30T21:42:01.505Z",
-      "lastSuccessAt": "2026-12-30T21:42:01.505Z"
+      "updatedAt": "2026-12-31T02:32:23.533Z",
+      "lastSuccessAt": "2026-12-31T02:32:23.533Z"
     },
     {
       "kind": "search",
@@ -133,8 +45,96 @@
       "status": "ok",
       "count": 120,
       "emptyStreak": 0,
-      "updatedAt": "2026-12-30T21:42:01.409Z",
-      "lastSuccessAt": "2026-12-30T21:42:01.409Z"
+      "updatedAt": "2026-12-31T02:32:21.592Z",
+      "lastSuccessAt": "2026-12-31T02:32:21.592Z"
+    },
+    {
+      "kind": "search",
+      "file": "search/origami-dragon.json",
+      "keyword": "origami dragon",
+      "slug": "origami-dragon",
+      "status": "ok",
+      "count": 120,
+      "emptyStreak": 0,
+      "updatedAt": "2026-12-31T02:32:21.471Z",
+      "lastSuccessAt": "2026-12-31T02:32:21.471Z"
+    },
+    {
+      "kind": "search",
+      "file": "search/animal.json",
+      "keyword": "Animal",
+      "slug": "animal",
+      "status": "ok",
+      "count": 120,
+      "emptyStreak": 0,
+      "updatedAt": "2026-12-31T02:32:14.396Z",
+      "lastSuccessAt": "2026-12-31T02:32:14.396Z"
+    },
+    {
+      "kind": "search",
+      "file": "search/planner.json",
+      "keyword": "planner",
+      "slug": "planner",
+      "status": "ok",
+      "count": 120,
+      "emptyStreak": 0,
+      "updatedAt": "2026-12-31T02:32:05.076Z",
+      "lastSuccessAt": "2026-12-31T02:32:05.076Z"
+    },
+    {
+      "kind": "search",
+      "file": "search/ronaldo.json",
+      "keyword": "ronaldo",
+      "slug": "ronaldo",
+      "status": "ok",
+      "count": 120,
+      "emptyStreak": 0,
+      "updatedAt": "2026-12-31T02:32:01.745Z",
+      "lastSuccessAt": "2026-12-31T02:32:01.745Z"
+    },
+    {
+      "kind": "search",
+      "file": "search/palaestine.json",
+      "keyword": "PALAESTINE",
+      "slug": "palaestine",
+      "status": "ok",
+      "count": 120,
+      "emptyStreak": 0,
+      "updatedAt": "2026-12-31T02:32:01.704Z",
+      "lastSuccessAt": "2026-12-31T02:32:01.704Z"
+    },
+    {
+      "kind": "search",
+      "file": "search/football.json",
+      "keyword": "football",
+      "slug": "football",
+      "status": "ok",
+      "count": 2,
+      "emptyStreak": 0,
+      "updatedAt": "2026-12-31T02:31:55.717Z",
+      "lastSuccessAt": "2026-12-31T02:31:55.717Z"
+    },
+    {
+      "kind": "search",
+      "file": "search/tigre.json",
+      "keyword": "tigre",
+      "slug": "tigre",
+      "status": "ok",
+      "count": 120,
+      "emptyStreak": 0,
+      "updatedAt": "2026-12-31T02:31:55.608Z",
+      "lastSuccessAt": "2026-12-31T02:31:55.608Z"
+    },
+    {
+      "kind": "search",
+      "file": "search/chocolat.json",
+      "keyword": "chocolat",
+      "slug": "chocolat",
+      "status": "ok",
+      "count": 120,
+      "emptyStreak": 0,
+      "updatedAt": "2026-12-31T02:31:48.744Z",
+      "lastSuccessAt": "2026-12-31T02:31:48.744Z"
     },
     {
       "kind": "search",
@@ -144,8 +144,8 @@
       "status": "ok",
       "count": 120,
       "emptyStreak": 0,
-      "updatedAt": "2026-12-30T21:41:46.628Z",
-      "lastSuccessAt": "2026-12-30T21:41:46.628Z"
+      "updatedAt": "2026-12-31T02:31:44.924Z",
+      "lastSuccessAt": "2026-12-31T02:31:44.924Z"
     },
     {
       "kind": "search",
@@ -155,41 +155,8 @@
       "status": "ok",
       "count": 120,
       "emptyStreak": 0,
-      "updatedAt": "2026-12-30T21:41:25.947Z",
-      "lastSuccessAt": "2026-12-30T21:41:25.947Z"
-    },
-    {
-      "kind": "search",
-      "file": "search/viral.json",
-      "keyword": "Viral",
-      "slug": "viral",
-      "status": "ok",
-      "count": 120,
-      "emptyStreak": 0,
-      "updatedAt": "2026-12-30T21:41:21.722Z",
-      "lastSuccessAt": "2026-12-30T21:41:21.722Z"
-    },
-    {
-      "kind": "search",
-      "file": "search/kinetic-sand-art.json",
-      "keyword": "kinetic sand art",
-      "slug": "kinetic-sand-art",
-      "status": "ok",
-      "count": 120,
-      "emptyStreak": 0,
-      "updatedAt": "2026-12-30T21:41:19.065Z",
-      "lastSuccessAt": "2026-12-30T21:41:19.065Z"
-    },
-    {
-      "kind": "search",
-      "file": "search/nepal.json",
-      "keyword": "NEPAL",
-      "slug": "nepal",
-      "status": "ok",
-      "count": 120,
-      "emptyStreak": 0,
-      "updatedAt": "2026-12-30T21:41:14.074Z",
-      "lastSuccessAt": "2026-12-30T21:41:14.074Z"
+      "updatedAt": "2026-12-31T02:31:34.091Z",
+      "lastSuccessAt": "2026-12-31T02:31:34.091Z"
     },
     {
       "kind": "search",
@@ -199,107 +166,8 @@
       "status": "ok",
       "count": 120,
       "emptyStreak": 0,
-      "updatedAt": "2026-12-30T21:41:11.467Z",
-      "lastSuccessAt": "2026-12-30T21:41:11.467Z"
-    },
-    {
-      "kind": "search",
-      "file": "search/ai-tools.json",
-      "keyword": "ai tools",
-      "slug": "ai-tools",
-      "status": "ok",
-      "count": 120,
-      "emptyStreak": 0,
-      "updatedAt": "2026-12-30T21:41:02.648Z",
-      "lastSuccessAt": "2026-12-30T21:41:02.648Z"
-    },
-    {
-      "kind": "search",
-      "file": "search/dogs.json",
-      "keyword": "dogs",
-      "slug": "dogs",
-      "status": "ok",
-      "count": 120,
-      "emptyStreak": 0,
-      "updatedAt": "2026-12-30T21:40:58.030Z",
-      "lastSuccessAt": "2026-12-30T21:40:58.030Z"
-    },
-    {
-      "kind": "search",
-      "file": "search/weight.json",
-      "keyword": "weight",
-      "slug": "weight",
-      "status": "ok",
-      "count": 54,
-      "emptyStreak": 0,
-      "updatedAt": "2026-12-30T21:40:56.501Z",
-      "lastSuccessAt": "2026-12-30T21:40:56.501Z"
-    },
-    {
-      "kind": "search",
-      "file": "search/algerie.json",
-      "keyword": "ALGERIE",
-      "slug": "algerie",
-      "status": "ok",
-      "count": 120,
-      "emptyStreak": 0,
-      "updatedAt": "2026-12-30T21:40:54.974Z",
-      "lastSuccessAt": "2026-12-30T21:40:54.974Z"
-    },
-    {
-      "kind": "search",
-      "file": "search/recipes.json",
-      "keyword": "recipes",
-      "slug": "recipes",
-      "status": "ok",
-      "count": 120,
-      "emptyStreak": 0,
-      "updatedAt": "2026-12-30T21:40:53.688Z",
-      "lastSuccessAt": "2026-12-30T21:40:53.688Z"
-    },
-    {
-      "kind": "search",
-      "file": "search/nba.json",
-      "keyword": "nba",
-      "slug": "nba",
-      "status": "ok",
-      "count": 120,
-      "emptyStreak": 0,
-      "updatedAt": "2026-12-30T21:40:53.128Z",
-      "lastSuccessAt": "2026-12-30T21:40:53.128Z"
-    },
-    {
-      "kind": "search",
-      "file": "search/wooden-robot.json",
-      "keyword": "wooden robot",
-      "slug": "wooden-robot",
-      "status": "ok",
-      "count": 120,
-      "emptyStreak": 0,
-      "updatedAt": "2026-12-30T21:40:49.489Z",
-      "lastSuccessAt": "2026-12-30T21:40:49.489Z"
-    },
-    {
-      "kind": "search",
-      "file": "search/chapeau.json",
-      "keyword": "chapeau",
-      "slug": "chapeau",
-      "status": "ok",
-      "count": 120,
-      "emptyStreak": 0,
-      "updatedAt": "2026-12-30T21:40:34.303Z",
-      "lastSuccessAt": "2026-12-30T21:40:34.303Z"
-    },
-    {
-      "kind": "search",
-      "file": "search/crochets.json",
-      "keyword": "Crochets",
-      "slug": "crochets",
-      "status": "ok",
-      "count": 120,
-      "emptyStreak": 0,
-      "updatedAt": "2026-12-30T21:40:21.333Z",
-      "lastSuccessAt": "2026-12-30T21:40:21.333Z"
+      "updatedAt": "2026-12-31T02:31:12.080Z",
+      "lastSuccessAt": "2026-12-31T02:31:12.080Z"
     },
     {
       "kind": "search",
@@ -309,8 +177,140 @@
       "status": "ok",
       "count": 120,
       "emptyStreak": 0,
-      "updatedAt": "2026-12-30T21:40:19.184Z",
-      "lastSuccessAt": "2026-12-30T21:40:19.184Z"
+      "updatedAt": "2026-12-31T02:31:09.006Z",
+      "lastSuccessAt": "2026-12-31T02:31:09.006Z"
+    },
+    {
+      "kind": "search",
+      "file": "search/kinetic-sand-art.json",
+      "keyword": "kinetic sand art",
+      "slug": "kinetic-sand-art",
+      "status": "ok",
+      "count": 120,
+      "emptyStreak": 0,
+      "updatedAt": "2026-12-31T02:30:58.465Z",
+      "lastSuccessAt": "2026-12-31T02:30:58.465Z"
+    },
+    {
+      "kind": "search",
+      "file": "search/weight.json",
+      "keyword": "weight",
+      "slug": "weight",
+      "status": "ok",
+      "count": 53,
+      "emptyStreak": 0,
+      "updatedAt": "2026-12-31T02:30:57.374Z",
+      "lastSuccessAt": "2026-12-31T02:30:57.374Z"
+    },
+    {
+      "kind": "search",
+      "file": "search/viral.json",
+      "keyword": "Viral",
+      "slug": "viral",
+      "status": "ok",
+      "count": 3,
+      "emptyStreak": 0,
+      "updatedAt": "2026-12-31T02:30:53.463Z",
+      "lastSuccessAt": "2026-12-31T02:30:53.463Z"
+    },
+    {
+      "kind": "search",
+      "file": "search/dogs.json",
+      "keyword": "dogs",
+      "slug": "dogs",
+      "status": "ok",
+      "count": 120,
+      "emptyStreak": 0,
+      "updatedAt": "2026-12-31T02:30:53.166Z",
+      "lastSuccessAt": "2026-12-31T02:30:53.166Z"
+    },
+    {
+      "kind": "search",
+      "file": "search/nepal.json",
+      "keyword": "NEPAL",
+      "slug": "nepal",
+      "status": "ok",
+      "count": 120,
+      "emptyStreak": 0,
+      "updatedAt": "2026-12-31T02:30:52.884Z",
+      "lastSuccessAt": "2026-12-31T02:30:52.884Z"
+    },
+    {
+      "kind": "search",
+      "file": "search/algerie.json",
+      "keyword": "ALGERIE",
+      "slug": "algerie",
+      "status": "ok",
+      "count": 120,
+      "emptyStreak": 0,
+      "updatedAt": "2026-12-31T02:30:46.238Z",
+      "lastSuccessAt": "2026-12-31T02:30:46.238Z"
+    },
+    {
+      "kind": "search",
+      "file": "search/ai-tools.json",
+      "keyword": "ai tools",
+      "slug": "ai-tools",
+      "status": "ok",
+      "count": 120,
+      "emptyStreak": 0,
+      "updatedAt": "2026-12-31T02:30:44.150Z",
+      "lastSuccessAt": "2026-12-31T02:30:44.150Z"
+    },
+    {
+      "kind": "search",
+      "file": "search/wooden-robot.json",
+      "keyword": "wooden robot",
+      "slug": "wooden-robot",
+      "status": "ok",
+      "count": 120,
+      "emptyStreak": 0,
+      "updatedAt": "2026-12-31T02:30:38.879Z",
+      "lastSuccessAt": "2026-12-31T02:30:38.879Z"
+    },
+    {
+      "kind": "search",
+      "file": "search/crochets.json",
+      "keyword": "Crochets",
+      "slug": "crochets",
+      "status": "ok",
+      "count": 15,
+      "emptyStreak": 0,
+      "updatedAt": "2026-12-31T02:30:38.584Z",
+      "lastSuccessAt": "2026-12-31T02:30:38.584Z"
+    },
+    {
+      "kind": "search",
+      "file": "search/chapeau.json",
+      "keyword": "chapeau",
+      "slug": "chapeau",
+      "status": "ok",
+      "count": 120,
+      "emptyStreak": 0,
+      "updatedAt": "2026-12-31T02:30:35.682Z",
+      "lastSuccessAt": "2026-12-31T02:30:35.682Z"
+    },
+    {
+      "kind": "search",
+      "file": "search/recipes.json",
+      "keyword": "recipes",
+      "slug": "recipes",
+      "status": "ok",
+      "count": 120,
+      "emptyStreak": 0,
+      "updatedAt": "2026-12-31T02:30:31.371Z",
+      "lastSuccessAt": "2026-12-31T02:30:31.371Z"
+    },
+    {
+      "kind": "search",
+      "file": "search/nba.json",
+      "keyword": "nba",
+      "slug": "nba",
+      "status": "ok",
+      "count": 120,
+      "emptyStreak": 0,
+      "updatedAt": "2026-12-31T02:30:28.896Z",
+      "lastSuccessAt": "2026-12-31T02:30:28.896Z"
     },
     {
       "kind": "search",
@@ -320,19 +320,8 @@
       "status": "ok",
       "count": 120,
       "emptyStreak": 0,
-      "updatedAt": "2026-12-30T21:40:12.711Z",
-      "lastSuccessAt": "2026-12-30T21:40:12.711Z"
-    },
-    {
-      "kind": "search",
-      "file": "search/rigragi.json",
-      "keyword": "RIGRAGI",
-      "slug": "rigragi",
-      "status": "ok",
-      "count": 108,
-      "emptyStreak": 0,
-      "updatedAt": "2026-12-30T21:40:01.669Z",
-      "lastSuccessAt": "2026-12-30T21:40:01.669Z"
+      "updatedAt": "2026-12-31T02:30:20.489Z",
+      "lastSuccessAt": "2026-12-31T02:30:20.489Z"
     },
     {
       "kind": "search",
@@ -340,21 +329,21 @@
       "keyword": "Footing",
       "slug": "footing",
       "status": "ok",
-      "count": 98,
+      "count": 111,
       "emptyStreak": 0,
-      "updatedAt": "2026-12-30T21:39:57.864Z",
-      "lastSuccessAt": "2026-12-30T21:39:57.864Z"
+      "updatedAt": "2026-12-31T02:29:48.844Z",
+      "lastSuccessAt": "2026-12-31T02:29:48.844Z"
     },
     {
       "kind": "search",
-      "file": "search/weight-loss.json",
-      "keyword": "weight loss",
-      "slug": "weight-loss",
+      "file": "search/rigragi.json",
+      "keyword": "RIGRAGI",
+      "slug": "rigragi",
       "status": "ok",
-      "count": 34,
+      "count": 95,
       "emptyStreak": 0,
-      "updatedAt": "2026-12-30T21:39:54.575Z",
-      "lastSuccessAt": "2026-12-30T21:39:54.575Z"
+      "updatedAt": "2026-12-31T02:29:47.783Z",
+      "lastSuccessAt": "2026-12-31T02:29:47.783Z"
     },
     {
       "kind": "search",
@@ -364,52 +353,19 @@
       "status": "ok",
       "count": 120,
       "emptyStreak": 0,
-      "updatedAt": "2026-12-30T21:39:50.605Z",
-      "lastSuccessAt": "2026-12-30T21:39:50.605Z"
+      "updatedAt": "2026-12-31T02:29:40.760Z",
+      "lastSuccessAt": "2026-12-31T02:29:40.760Z"
     },
     {
       "kind": "search",
-      "file": "search/macbook.json",
-      "keyword": "MACBOOK",
-      "slug": "macbook",
-      "status": "ok",
-      "count": 120,
-      "emptyStreak": 0,
-      "updatedAt": "2026-12-30T21:39:47.634Z",
-      "lastSuccessAt": "2026-12-30T21:39:47.634Z"
-    },
-    {
-      "kind": "search",
-      "file": "search/coloring.json",
-      "keyword": "coloring",
-      "slug": "coloring",
-      "status": "ok",
-      "count": 120,
-      "emptyStreak": 0,
-      "updatedAt": "2026-12-30T21:39:45.389Z",
-      "lastSuccessAt": "2026-12-30T21:39:45.389Z"
-    },
-    {
-      "kind": "search",
-      "file": "search/viral-recipes.json",
-      "keyword": "viral recipes",
-      "slug": "viral-recipes",
-      "status": "ok",
-      "count": 120,
-      "emptyStreak": 0,
-      "updatedAt": "2026-12-30T21:39:43.832Z",
-      "lastSuccessAt": "2026-12-30T21:39:43.832Z"
-    },
-    {
-      "kind": "search",
-      "file": "search/weight-losss.json",
-      "keyword": "weight losss",
-      "slug": "weight-losss",
+      "file": "search/weight-loss.json",
+      "keyword": "weight loss",
+      "slug": "weight-loss",
       "status": "ok",
       "count": 46,
       "emptyStreak": 0,
-      "updatedAt": "2026-12-30T21:39:43.821Z",
-      "lastSuccessAt": "2026-12-30T21:39:43.821Z"
+      "updatedAt": "2026-12-31T02:29:39.702Z",
+      "lastSuccessAt": "2026-12-31T02:29:39.702Z"
     },
     {
       "kind": "search",
@@ -419,30 +375,30 @@
       "status": "ok",
       "count": 120,
       "emptyStreak": 0,
-      "updatedAt": "2026-12-30T21:39:43.762Z",
-      "lastSuccessAt": "2026-12-30T21:39:43.762Z"
+      "updatedAt": "2026-12-31T02:29:35.213Z",
+      "lastSuccessAt": "2026-12-31T02:29:35.213Z"
     },
     {
       "kind": "search",
-      "file": "search/ceramic-pottery.json",
-      "keyword": "ceramic pottery",
-      "slug": "ceramic-pottery",
+      "file": "search/coloring.json",
+      "keyword": "coloring",
+      "slug": "coloring",
       "status": "ok",
       "count": 120,
       "emptyStreak": 0,
-      "updatedAt": "2026-12-30T21:39:41.526Z",
-      "lastSuccessAt": "2026-12-30T21:39:41.526Z"
+      "updatedAt": "2026-12-31T02:29:34.643Z",
+      "lastSuccessAt": "2026-12-31T02:29:34.643Z"
     },
     {
       "kind": "search",
-      "file": "search/chicken-recipe.json",
-      "keyword": "chicken recipe",
-      "slug": "chicken-recipe",
+      "file": "search/basketball-highlights.json",
+      "keyword": "basketball highlights",
+      "slug": "basketball-highlights",
       "status": "ok",
-      "count": 120,
+      "count": 24,
       "emptyStreak": 0,
-      "updatedAt": "2026-12-30T21:39:41.330Z",
-      "lastSuccessAt": "2026-12-30T21:39:41.330Z"
+      "updatedAt": "2026-12-31T02:29:31.492Z",
+      "lastSuccessAt": "2026-12-31T02:29:31.492Z"
     },
     {
       "kind": "search",
@@ -452,19 +408,63 @@
       "status": "ok",
       "count": 120,
       "emptyStreak": 0,
-      "updatedAt": "2026-12-30T21:39:27.423Z",
-      "lastSuccessAt": "2026-12-30T21:39:27.423Z"
+      "updatedAt": "2026-12-31T02:29:31.284Z",
+      "lastSuccessAt": "2026-12-31T02:29:31.284Z"
     },
     {
       "kind": "search",
-      "file": "search/basketball-highlights.json",
-      "keyword": "basketball highlights",
-      "slug": "basketball-highlights",
+      "file": "search/weight-losss.json",
+      "keyword": "weight losss",
+      "slug": "weight-losss",
+      "status": "ok",
+      "count": 46,
+      "emptyStreak": 0,
+      "updatedAt": "2026-12-31T02:29:26.868Z",
+      "lastSuccessAt": "2026-12-31T02:29:26.868Z"
+    },
+    {
+      "kind": "search",
+      "file": "search/viral-recipes.json",
+      "keyword": "viral recipes",
+      "slug": "viral-recipes",
       "status": "ok",
       "count": 120,
       "emptyStreak": 0,
-      "updatedAt": "2026-12-30T21:38:48.373Z",
-      "lastSuccessAt": "2026-12-30T21:38:48.373Z"
+      "updatedAt": "2026-12-31T02:29:26.008Z",
+      "lastSuccessAt": "2026-12-31T02:29:26.008Z"
+    },
+    {
+      "kind": "search",
+      "file": "search/ceramic-pottery.json",
+      "keyword": "ceramic pottery",
+      "slug": "ceramic-pottery",
+      "status": "ok",
+      "count": 120,
+      "emptyStreak": 0,
+      "updatedAt": "2026-12-31T02:29:25.445Z",
+      "lastSuccessAt": "2026-12-31T02:29:25.445Z"
+    },
+    {
+      "kind": "search",
+      "file": "search/macbook.json",
+      "keyword": "MACBOOK",
+      "slug": "macbook",
+      "status": "ok",
+      "count": 120,
+      "emptyStreak": 0,
+      "updatedAt": "2026-12-31T02:29:22.195Z",
+      "lastSuccessAt": "2026-12-31T02:29:22.195Z"
+    },
+    {
+      "kind": "search",
+      "file": "search/chicken-recipe.json",
+      "keyword": "chicken recipe",
+      "slug": "chicken-recipe",
+      "status": "ok",
+      "count": 120,
+      "emptyStreak": 0,
+      "updatedAt": "2026-12-31T02:29:20.552Z",
+      "lastSuccessAt": "2026-12-31T02:29:20.552Z"
     },
     {
       "kind": "search",
@@ -474,8 +474,8 @@
       "status": "ok",
       "count": 120,
       "emptyStreak": 0,
-      "updatedAt": "2026-12-30T21:38:42.235Z",
-      "lastSuccessAt": "2026-12-30T21:38:42.235Z"
+      "updatedAt": "2026-12-31T02:29:17.820Z",
+      "lastSuccessAt": "2026-12-31T02:29:17.820Z"
     },
     {
       "kind": "search",
@@ -485,41 +485,19 @@
       "status": "ok",
       "count": 120,
       "emptyStreak": 0,
-      "updatedAt": "2026-12-30T21:38:38.027Z",
-      "lastSuccessAt": "2026-12-30T21:38:38.027Z"
+      "updatedAt": "2026-12-31T02:29:13.006Z",
+      "lastSuccessAt": "2026-12-31T02:29:13.006Z"
     },
     {
       "kind": "search",
-      "file": "search/ok.json",
-      "keyword": "ok",
-      "slug": "ok",
+      "file": "search/chicken.json",
+      "keyword": "CHICKEN",
+      "slug": "chicken",
       "status": "ok",
-      "count": 120,
+      "count": 91,
       "emptyStreak": 0,
-      "updatedAt": "2026-12-30T21:38:37.096Z",
-      "lastSuccessAt": "2026-12-30T21:38:37.096Z"
-    },
-    {
-      "kind": "search",
-      "file": "search/easy-chicken-dinner.json",
-      "keyword": "easy chicken dinner",
-      "slug": "easy-chicken-dinner",
-      "status": "ok",
-      "count": 120,
-      "emptyStreak": 0,
-      "updatedAt": "2026-12-30T21:38:35.215Z",
-      "lastSuccessAt": "2026-12-30T21:38:35.215Z"
-    },
-    {
-      "kind": "search",
-      "file": "search/chicken-meal-prep-ideas.json",
-      "keyword": "chicken meal prep ideas",
-      "slug": "chicken-meal-prep-ideas",
-      "status": "ok",
-      "count": 120,
-      "emptyStreak": 0,
-      "updatedAt": "2026-12-30T21:38:34.067Z",
-      "lastSuccessAt": "2026-12-30T21:38:34.067Z"
+      "updatedAt": "2026-12-31T02:28:32.924Z",
+      "lastSuccessAt": "2026-12-31T02:28:32.924Z"
     },
     {
       "kind": "search",
@@ -529,8 +507,8 @@
       "status": "ok",
       "count": 120,
       "emptyStreak": 0,
-      "updatedAt": "2026-12-30T21:38:32.842Z",
-      "lastSuccessAt": "2026-12-30T21:38:32.842Z"
+      "updatedAt": "2026-12-31T02:28:32.517Z",
+      "lastSuccessAt": "2026-12-31T02:28:32.517Z"
     },
     {
       "kind": "search",
@@ -540,8 +518,8 @@
       "status": "ok",
       "count": 120,
       "emptyStreak": 0,
-      "updatedAt": "2026-12-30T21:38:31.258Z",
-      "lastSuccessAt": "2026-12-30T21:38:31.258Z"
+      "updatedAt": "2026-12-31T02:28:31.959Z",
+      "lastSuccessAt": "2026-12-31T02:28:31.959Z"
     },
     {
       "kind": "search",
@@ -551,8 +529,30 @@
       "status": "ok",
       "count": 120,
       "emptyStreak": 0,
-      "updatedAt": "2026-12-30T21:38:30.219Z",
-      "lastSuccessAt": "2026-12-30T21:38:30.219Z"
+      "updatedAt": "2026-12-31T02:28:24.908Z",
+      "lastSuccessAt": "2026-12-31T02:28:24.908Z"
+    },
+    {
+      "kind": "search",
+      "file": "search/chicken-meal-prep-ideas.json",
+      "keyword": "chicken meal prep ideas",
+      "slug": "chicken-meal-prep-ideas",
+      "status": "ok",
+      "count": 120,
+      "emptyStreak": 0,
+      "updatedAt": "2026-12-31T02:28:24.140Z",
+      "lastSuccessAt": "2026-12-31T02:28:24.140Z"
+    },
+    {
+      "kind": "search",
+      "file": "search/ok.json",
+      "keyword": "ok",
+      "slug": "ok",
+      "status": "ok",
+      "count": 120,
+      "emptyStreak": 0,
+      "updatedAt": "2026-12-31T02:28:20.914Z",
+      "lastSuccessAt": "2026-12-31T02:28:20.914Z"
     },
     {
       "kind": "search",
@@ -562,8 +562,19 @@
       "status": "ok",
       "count": 120,
       "emptyStreak": 0,
-      "updatedAt": "2026-12-30T21:38:30.043Z",
-      "lastSuccessAt": "2026-12-30T21:38:30.043Z"
+      "updatedAt": "2026-12-31T02:28:18.747Z",
+      "lastSuccessAt": "2026-12-31T02:28:18.747Z"
+    },
+    {
+      "kind": "search",
+      "file": "search/easy-chicken-dinner.json",
+      "keyword": "easy chicken dinner",
+      "slug": "easy-chicken-dinner",
+      "status": "ok",
+      "count": 120,
+      "emptyStreak": 0,
+      "updatedAt": "2026-12-31T02:28:14.648Z",
+      "lastSuccessAt": "2026-12-31T02:28:14.648Z"
     },
     {
       "kind": "search",
@@ -571,32 +582,10 @@
       "keyword": "cat",
       "slug": "cat",
       "status": "ok",
-      "count": 1,
+      "count": 2,
       "emptyStreak": 0,
-      "updatedAt": "2026-12-30T21:38:30.037Z",
-      "lastSuccessAt": "2026-12-30T21:38:30.037Z"
-    },
-    {
-      "kind": "search",
-      "file": "search/chicken.json",
-      "keyword": "CHICKEN",
-      "slug": "chicken",
-      "status": "ok",
-      "count": 1,
-      "emptyStreak": 0,
-      "updatedAt": "2026-12-30T21:38:28.594Z",
-      "lastSuccessAt": "2026-12-30T21:38:28.594Z"
-    },
-    {
-      "kind": "search",
-      "file": "search/miniature-cooking-show.json",
-      "keyword": "miniature cooking show",
-      "slug": "miniature-cooking-show",
-      "status": "ok",
-      "count": 120,
-      "emptyStreak": 0,
-      "updatedAt": "2026-12-30T21:38:27.314Z",
-      "lastSuccessAt": "2026-12-30T21:38:27.314Z"
+      "updatedAt": "2026-12-31T02:28:12.098Z",
+      "lastSuccessAt": "2026-12-31T02:28:12.098Z"
     },
     {
       "kind": "search",
@@ -606,30 +595,8 @@
       "status": "ok",
       "count": 120,
       "emptyStreak": 0,
-      "updatedAt": "2026-12-30T21:38:26.404Z",
-      "lastSuccessAt": "2026-12-30T21:38:26.404Z"
-    },
-    {
-      "kind": "search",
-      "file": "search/bamboo-satellite-garden.json",
-      "keyword": "bamboo satellite garden",
-      "slug": "bamboo-satellite-garden",
-      "status": "empty",
-      "count": 0,
-      "emptyStreak": 10,
-      "updatedAt": "2026-12-30T15:39:29.102Z",
-      "lastSuccessAt": "2026-12-30T07:08:25.864Z"
-    },
-    {
-      "kind": "search",
-      "file": "search/quick-chicken-lunch.json",
-      "keyword": "quick chicken lunch",
-      "slug": "quick-chicken-lunch",
-      "status": "empty",
-      "count": 0,
-      "emptyStreak": 9,
-      "updatedAt": "2026-12-30T15:39:27.755Z",
-      "lastSuccessAt": "2026-12-30T07:08:29.811Z"
+      "updatedAt": "2026-12-31T02:28:11.616Z",
+      "lastSuccessAt": "2026-12-31T02:28:11.616Z"
     },
     {
       "kind": "search",
@@ -638,9 +605,42 @@
       "slug": "limoniastrum",
       "status": "empty",
       "count": 0,
-      "emptyStreak": 322,
-      "updatedAt": "2026-12-30T15:39:20.781Z",
-      "lastSuccessAt": "2026-12-30T07:08:24.554Z"
+      "emptyStreak": 323,
+      "updatedAt": "2026-12-31T02:28:10.694Z",
+      "lastSuccessAt": "2026-12-30T15:39:20.781Z"
+    },
+    {
+      "kind": "search",
+      "file": "search/quick-chicken-lunch.json",
+      "keyword": "quick chicken lunch",
+      "slug": "quick-chicken-lunch",
+      "status": "empty",
+      "count": 0,
+      "emptyStreak": 10,
+      "updatedAt": "2026-12-31T02:28:08.496Z",
+      "lastSuccessAt": "2026-12-30T15:39:27.755Z"
+    },
+    {
+      "kind": "search",
+      "file": "search/miniature-cooking-show.json",
+      "keyword": "miniature cooking show",
+      "slug": "miniature-cooking-show",
+      "status": "ok",
+      "count": 120,
+      "emptyStreak": 0,
+      "updatedAt": "2026-12-31T02:28:08.244Z",
+      "lastSuccessAt": "2026-12-31T02:28:08.244Z"
+    },
+    {
+      "kind": "search",
+      "file": "search/bamboo-satellite-garden.json",
+      "keyword": "bamboo satellite garden",
+      "slug": "bamboo-satellite-garden",
+      "status": "empty",
+      "count": 0,
+      "emptyStreak": 11,
+      "updatedAt": "2026-12-31T02:28:08.233Z",
+      "lastSuccessAt": "2026-12-30T15:39:29.102Z"
     },
     {
       "kind": "search",
@@ -664,413 +664,413 @@
   ],
   "keywords": [
     {
+      "keyword": "landscaping",
+      "slug": "landscaping",
+      "status": "ok",
+      "count": 112,
+      "updatedAt": "2026-12-31T02:33:31.431Z"
+    },
+    {
       "keyword": "Ufc",
       "slug": "ufc",
       "status": "ok",
       "count": 120,
-      "updatedAt": "2026-12-30T21:43:12.140Z"
-    },
-    {
-      "keyword": "origami dragon",
-      "slug": "origami-dragon",
-      "status": "ok",
-      "count": 120,
-      "updatedAt": "2026-12-30T21:43:07.655Z"
-    },
-    {
-      "keyword": "landscaping",
-      "slug": "landscaping",
-      "status": "ok",
-      "count": 120,
-      "updatedAt": "2026-12-30T21:42:46.730Z"
-    },
-    {
-      "keyword": "Animal",
-      "slug": "animal",
-      "status": "ok",
-      "count": 120,
-      "updatedAt": "2026-12-30T21:42:35.726Z"
-    },
-    {
-      "keyword": "PALAESTINE",
-      "slug": "palaestine",
-      "status": "ok",
-      "count": 120,
-      "updatedAt": "2026-12-30T21:42:33.791Z"
+      "updatedAt": "2026-12-31T02:32:55.483Z"
     },
     {
       "keyword": "USA",
       "slug": "usa",
       "status": "ok",
-      "count": 9,
-      "updatedAt": "2026-12-30T21:42:18.004Z"
-    },
-    {
-      "keyword": "tigre",
-      "slug": "tigre",
-      "status": "ok",
-      "count": 120,
-      "updatedAt": "2026-12-30T21:42:09.468Z"
-    },
-    {
-      "keyword": "planner",
-      "slug": "planner",
-      "status": "ok",
-      "count": 120,
-      "updatedAt": "2026-12-30T21:42:06.184Z"
-    },
-    {
-      "keyword": "chocolat",
-      "slug": "chocolat",
-      "status": "ok",
-      "count": 120,
-      "updatedAt": "2026-12-30T21:42:04.841Z"
-    },
-    {
-      "keyword": "football",
-      "slug": "football",
-      "status": "ok",
-      "count": 120,
-      "updatedAt": "2026-12-30T21:42:04.671Z"
-    },
-    {
-      "keyword": "ronaldo",
-      "slug": "ronaldo",
-      "status": "ok",
-      "count": 120,
-      "updatedAt": "2026-12-30T21:42:01.505Z"
+      "count": 40,
+      "updatedAt": "2026-12-31T02:32:23.533Z"
     },
     {
       "keyword": "trump",
       "slug": "trump",
       "status": "ok",
       "count": 120,
-      "updatedAt": "2026-12-30T21:42:01.409Z"
+      "updatedAt": "2026-12-31T02:32:21.592Z"
+    },
+    {
+      "keyword": "origami dragon",
+      "slug": "origami-dragon",
+      "status": "ok",
+      "count": 120,
+      "updatedAt": "2026-12-31T02:32:21.471Z"
+    },
+    {
+      "keyword": "Animal",
+      "slug": "animal",
+      "status": "ok",
+      "count": 120,
+      "updatedAt": "2026-12-31T02:32:14.396Z"
+    },
+    {
+      "keyword": "planner",
+      "slug": "planner",
+      "status": "ok",
+      "count": 120,
+      "updatedAt": "2026-12-31T02:32:05.076Z"
+    },
+    {
+      "keyword": "ronaldo",
+      "slug": "ronaldo",
+      "status": "ok",
+      "count": 120,
+      "updatedAt": "2026-12-31T02:32:01.745Z"
+    },
+    {
+      "keyword": "PALAESTINE",
+      "slug": "palaestine",
+      "status": "ok",
+      "count": 120,
+      "updatedAt": "2026-12-31T02:32:01.704Z"
+    },
+    {
+      "keyword": "football",
+      "slug": "football",
+      "status": "ok",
+      "count": 2,
+      "updatedAt": "2026-12-31T02:31:55.717Z"
+    },
+    {
+      "keyword": "tigre",
+      "slug": "tigre",
+      "status": "ok",
+      "count": 120,
+      "updatedAt": "2026-12-31T02:31:55.608Z"
+    },
+    {
+      "keyword": "chocolat",
+      "slug": "chocolat",
+      "status": "ok",
+      "count": 120,
+      "updatedAt": "2026-12-31T02:31:48.744Z"
     },
     {
       "keyword": "coloring pages",
       "slug": "coloring-pages",
       "status": "ok",
       "count": 120,
-      "updatedAt": "2026-12-30T21:41:46.628Z"
+      "updatedAt": "2026-12-31T02:31:44.924Z"
     },
     {
       "keyword": "morocco",
       "slug": "morocco",
       "status": "ok",
       "count": 120,
-      "updatedAt": "2026-12-30T21:41:25.947Z"
-    },
-    {
-      "keyword": "Viral",
-      "slug": "viral",
-      "status": "ok",
-      "count": 120,
-      "updatedAt": "2026-12-30T21:41:21.722Z"
-    },
-    {
-      "keyword": "kinetic sand art",
-      "slug": "kinetic-sand-art",
-      "status": "ok",
-      "count": 120,
-      "updatedAt": "2026-12-30T21:41:19.065Z"
-    },
-    {
-      "keyword": "NEPAL",
-      "slug": "nepal",
-      "status": "ok",
-      "count": 120,
-      "updatedAt": "2026-12-30T21:41:14.074Z"
+      "updatedAt": "2026-12-31T02:31:34.091Z"
     },
     {
       "keyword": "dropshipping",
       "slug": "dropshipping",
       "status": "ok",
       "count": 120,
-      "updatedAt": "2026-12-30T21:41:11.467Z"
-    },
-    {
-      "keyword": "ai tools",
-      "slug": "ai-tools",
-      "status": "ok",
-      "count": 120,
-      "updatedAt": "2026-12-30T21:41:02.648Z"
-    },
-    {
-      "keyword": "dogs",
-      "slug": "dogs",
-      "status": "ok",
-      "count": 120,
-      "updatedAt": "2026-12-30T21:40:58.030Z"
-    },
-    {
-      "keyword": "weight",
-      "slug": "weight",
-      "status": "ok",
-      "count": 54,
-      "updatedAt": "2026-12-30T21:40:56.501Z"
-    },
-    {
-      "keyword": "ALGERIE",
-      "slug": "algerie",
-      "status": "ok",
-      "count": 120,
-      "updatedAt": "2026-12-30T21:40:54.974Z"
-    },
-    {
-      "keyword": "recipes",
-      "slug": "recipes",
-      "status": "ok",
-      "count": 120,
-      "updatedAt": "2026-12-30T21:40:53.688Z"
-    },
-    {
-      "keyword": "nba",
-      "slug": "nba",
-      "status": "ok",
-      "count": 120,
-      "updatedAt": "2026-12-30T21:40:53.128Z"
-    },
-    {
-      "keyword": "wooden robot",
-      "slug": "wooden-robot",
-      "status": "ok",
-      "count": 120,
-      "updatedAt": "2026-12-30T21:40:49.489Z"
-    },
-    {
-      "keyword": "chapeau",
-      "slug": "chapeau",
-      "status": "ok",
-      "count": 120,
-      "updatedAt": "2026-12-30T21:40:34.303Z"
-    },
-    {
-      "keyword": "Crochets",
-      "slug": "crochets",
-      "status": "ok",
-      "count": 120,
-      "updatedAt": "2026-12-30T21:40:21.333Z"
+      "updatedAt": "2026-12-31T02:31:12.080Z"
     },
     {
       "keyword": "skincare",
       "slug": "skincare",
       "status": "ok",
       "count": 120,
-      "updatedAt": "2026-12-30T21:40:19.184Z"
+      "updatedAt": "2026-12-31T02:31:09.006Z"
+    },
+    {
+      "keyword": "kinetic sand art",
+      "slug": "kinetic-sand-art",
+      "status": "ok",
+      "count": 120,
+      "updatedAt": "2026-12-31T02:30:58.465Z"
+    },
+    {
+      "keyword": "weight",
+      "slug": "weight",
+      "status": "ok",
+      "count": 53,
+      "updatedAt": "2026-12-31T02:30:57.374Z"
+    },
+    {
+      "keyword": "Viral",
+      "slug": "viral",
+      "status": "ok",
+      "count": 3,
+      "updatedAt": "2026-12-31T02:30:53.463Z"
+    },
+    {
+      "keyword": "dogs",
+      "slug": "dogs",
+      "status": "ok",
+      "count": 120,
+      "updatedAt": "2026-12-31T02:30:53.166Z"
+    },
+    {
+      "keyword": "NEPAL",
+      "slug": "nepal",
+      "status": "ok",
+      "count": 120,
+      "updatedAt": "2026-12-31T02:30:52.884Z"
+    },
+    {
+      "keyword": "ALGERIE",
+      "slug": "algerie",
+      "status": "ok",
+      "count": 120,
+      "updatedAt": "2026-12-31T02:30:46.238Z"
+    },
+    {
+      "keyword": "ai tools",
+      "slug": "ai-tools",
+      "status": "ok",
+      "count": 120,
+      "updatedAt": "2026-12-31T02:30:44.150Z"
+    },
+    {
+      "keyword": "wooden robot",
+      "slug": "wooden-robot",
+      "status": "ok",
+      "count": 120,
+      "updatedAt": "2026-12-31T02:30:38.879Z"
+    },
+    {
+      "keyword": "Crochets",
+      "slug": "crochets",
+      "status": "ok",
+      "count": 15,
+      "updatedAt": "2026-12-31T02:30:38.584Z"
+    },
+    {
+      "keyword": "chapeau",
+      "slug": "chapeau",
+      "status": "ok",
+      "count": 120,
+      "updatedAt": "2026-12-31T02:30:35.682Z"
+    },
+    {
+      "keyword": "recipes",
+      "slug": "recipes",
+      "status": "ok",
+      "count": 120,
+      "updatedAt": "2026-12-31T02:30:31.371Z"
+    },
+    {
+      "keyword": "nba",
+      "slug": "nba",
+      "status": "ok",
+      "count": 120,
+      "updatedAt": "2026-12-31T02:30:28.896Z"
     },
     {
       "keyword": "messi",
       "slug": "messi",
       "status": "ok",
       "count": 120,
-      "updatedAt": "2026-12-30T21:40:12.711Z"
-    },
-    {
-      "keyword": "RIGRAGI",
-      "slug": "rigragi",
-      "status": "ok",
-      "count": 108,
-      "updatedAt": "2026-12-30T21:40:01.669Z"
+      "updatedAt": "2026-12-31T02:30:20.489Z"
     },
     {
       "keyword": "Footing",
       "slug": "footing",
       "status": "ok",
-      "count": 98,
-      "updatedAt": "2026-12-30T21:39:57.864Z"
+      "count": 111,
+      "updatedAt": "2026-12-31T02:29:48.844Z"
     },
     {
-      "keyword": "weight loss",
-      "slug": "weight-loss",
+      "keyword": "RIGRAGI",
+      "slug": "rigragi",
       "status": "ok",
-      "count": 34,
-      "updatedAt": "2026-12-30T21:39:54.575Z"
+      "count": 95,
+      "updatedAt": "2026-12-31T02:29:47.783Z"
     },
     {
       "keyword": "dog",
       "slug": "dog",
       "status": "ok",
       "count": 120,
-      "updatedAt": "2026-12-30T21:39:50.605Z"
+      "updatedAt": "2026-12-31T02:29:40.760Z"
     },
     {
-      "keyword": "MACBOOK",
-      "slug": "macbook",
-      "status": "ok",
-      "count": 120,
-      "updatedAt": "2026-12-30T21:39:47.634Z"
-    },
-    {
-      "keyword": "coloring",
-      "slug": "coloring",
-      "status": "ok",
-      "count": 120,
-      "updatedAt": "2026-12-30T21:39:45.389Z"
-    },
-    {
-      "keyword": "viral recipes",
-      "slug": "viral-recipes",
-      "status": "ok",
-      "count": 120,
-      "updatedAt": "2026-12-30T21:39:43.832Z"
-    },
-    {
-      "keyword": "weight losss",
-      "slug": "weight-losss",
+      "keyword": "weight loss",
+      "slug": "weight-loss",
       "status": "ok",
       "count": 46,
-      "updatedAt": "2026-12-30T21:39:43.821Z"
+      "updatedAt": "2026-12-31T02:29:39.702Z"
     },
     {
       "keyword": "ALI BABA",
       "slug": "ali-baba",
       "status": "ok",
       "count": 120,
-      "updatedAt": "2026-12-30T21:39:43.762Z"
+      "updatedAt": "2026-12-31T02:29:35.213Z"
     },
     {
-      "keyword": "ceramic pottery",
-      "slug": "ceramic-pottery",
+      "keyword": "coloring",
+      "slug": "coloring",
       "status": "ok",
       "count": 120,
-      "updatedAt": "2026-12-30T21:39:41.526Z"
+      "updatedAt": "2026-12-31T02:29:34.643Z"
     },
     {
-      "keyword": "chicken recipe",
-      "slug": "chicken-recipe",
+      "keyword": "basketball highlights",
+      "slug": "basketball-highlights",
       "status": "ok",
-      "count": 120,
-      "updatedAt": "2026-12-30T21:39:41.330Z"
+      "count": 24,
+      "updatedAt": "2026-12-31T02:29:31.492Z"
     },
     {
       "keyword": "etsy",
       "slug": "etsy",
       "status": "ok",
       "count": 120,
-      "updatedAt": "2026-12-30T21:39:27.423Z"
+      "updatedAt": "2026-12-31T02:29:31.284Z"
     },
     {
-      "keyword": "basketball highlights",
-      "slug": "basketball-highlights",
+      "keyword": "weight losss",
+      "slug": "weight-losss",
+      "status": "ok",
+      "count": 46,
+      "updatedAt": "2026-12-31T02:29:26.868Z"
+    },
+    {
+      "keyword": "viral recipes",
+      "slug": "viral-recipes",
       "status": "ok",
       "count": 120,
-      "updatedAt": "2026-12-30T21:38:48.373Z"
+      "updatedAt": "2026-12-31T02:29:26.008Z"
+    },
+    {
+      "keyword": "ceramic pottery",
+      "slug": "ceramic-pottery",
+      "status": "ok",
+      "count": 120,
+      "updatedAt": "2026-12-31T02:29:25.445Z"
+    },
+    {
+      "keyword": "MACBOOK",
+      "slug": "macbook",
+      "status": "ok",
+      "count": 120,
+      "updatedAt": "2026-12-31T02:29:22.195Z"
+    },
+    {
+      "keyword": "chicken recipe",
+      "slug": "chicken-recipe",
+      "status": "ok",
+      "count": 120,
+      "updatedAt": "2026-12-31T02:29:20.552Z"
     },
     {
       "keyword": "Collagen",
       "slug": "collagen",
       "status": "ok",
       "count": 120,
-      "updatedAt": "2026-12-30T21:38:42.235Z"
+      "updatedAt": "2026-12-31T02:29:17.820Z"
     },
     {
       "keyword": "aquarium cleaning",
       "slug": "aquarium-cleaning",
       "status": "ok",
       "count": 120,
-      "updatedAt": "2026-12-30T21:38:38.027Z"
+      "updatedAt": "2026-12-31T02:29:13.006Z"
     },
     {
-      "keyword": "ok",
-      "slug": "ok",
+      "keyword": "CHICKEN",
+      "slug": "chicken",
       "status": "ok",
-      "count": 120,
-      "updatedAt": "2026-12-30T21:38:37.096Z"
-    },
-    {
-      "keyword": "easy chicken dinner",
-      "slug": "easy-chicken-dinner",
-      "status": "ok",
-      "count": 120,
-      "updatedAt": "2026-12-30T21:38:35.215Z"
-    },
-    {
-      "keyword": "chicken meal prep ideas",
-      "slug": "chicken-meal-prep-ideas",
-      "status": "ok",
-      "count": 120,
-      "updatedAt": "2026-12-30T21:38:34.067Z"
+      "count": 91,
+      "updatedAt": "2026-12-31T02:28:32.924Z"
     },
     {
       "keyword": "digital products",
       "slug": "digital-products",
       "status": "ok",
       "count": 120,
-      "updatedAt": "2026-12-30T21:38:32.842Z"
+      "updatedAt": "2026-12-31T02:28:32.517Z"
     },
     {
       "keyword": "flower",
       "slug": "flower",
       "status": "ok",
       "count": 120,
-      "updatedAt": "2026-12-30T21:38:31.258Z"
+      "updatedAt": "2026-12-31T02:28:31.959Z"
     },
     {
       "keyword": "tigers",
       "slug": "tigers",
       "status": "ok",
       "count": 120,
-      "updatedAt": "2026-12-30T21:38:30.219Z"
+      "updatedAt": "2026-12-31T02:28:24.908Z"
+    },
+    {
+      "keyword": "chicken meal prep ideas",
+      "slug": "chicken-meal-prep-ideas",
+      "status": "ok",
+      "count": 120,
+      "updatedAt": "2026-12-31T02:28:24.140Z"
+    },
+    {
+      "keyword": "ok",
+      "slug": "ok",
+      "status": "ok",
+      "count": 120,
+      "updatedAt": "2026-12-31T02:28:20.914Z"
     },
     {
       "keyword": "volcano cake",
       "slug": "volcano-cake",
       "status": "ok",
       "count": 120,
-      "updatedAt": "2026-12-30T21:38:30.043Z"
+      "updatedAt": "2026-12-31T02:28:18.747Z"
+    },
+    {
+      "keyword": "easy chicken dinner",
+      "slug": "easy-chicken-dinner",
+      "status": "ok",
+      "count": 120,
+      "updatedAt": "2026-12-31T02:28:14.648Z"
     },
     {
       "keyword": "cat",
       "slug": "cat",
       "status": "ok",
-      "count": 1,
-      "updatedAt": "2026-12-30T21:38:30.037Z"
-    },
-    {
-      "keyword": "CHICKEN",
-      "slug": "chicken",
-      "status": "ok",
-      "count": 1,
-      "updatedAt": "2026-12-30T21:38:28.594Z"
-    },
-    {
-      "keyword": "miniature cooking show",
-      "slug": "miniature-cooking-show",
-      "status": "ok",
-      "count": 120,
-      "updatedAt": "2026-12-30T21:38:27.314Z"
+      "count": 2,
+      "updatedAt": "2026-12-31T02:28:12.098Z"
     },
     {
       "keyword": "digital",
       "slug": "digital",
       "status": "ok",
       "count": 120,
-      "updatedAt": "2026-12-30T21:38:26.404Z"
-    },
-    {
-      "keyword": "bamboo satellite garden",
-      "slug": "bamboo-satellite-garden",
-      "status": "empty",
-      "count": 0,
-      "updatedAt": "2026-12-30T15:39:29.102Z",
-      "emptyStreak": 10
-    },
-    {
-      "keyword": "quick chicken lunch",
-      "slug": "quick-chicken-lunch",
-      "status": "empty",
-      "count": 0,
-      "updatedAt": "2026-12-30T15:39:27.755Z",
-      "emptyStreak": 9
+      "updatedAt": "2026-12-31T02:28:11.616Z"
     },
     {
       "keyword": "limoniastrum",
       "slug": "limoniastrum",
       "status": "empty",
       "count": 0,
-      "updatedAt": "2026-12-30T15:39:20.781Z",
-      "emptyStreak": 322
+      "updatedAt": "2026-12-31T02:28:10.694Z",
+      "emptyStreak": 323
+    },
+    {
+      "keyword": "quick chicken lunch",
+      "slug": "quick-chicken-lunch",
+      "status": "empty",
+      "count": 0,
+      "updatedAt": "2026-12-31T02:28:08.496Z",
+      "emptyStreak": 10
+    },
+    {
+      "keyword": "miniature cooking show",
+      "slug": "miniature-cooking-show",
+      "status": "ok",
+      "count": 120,
+      "updatedAt": "2026-12-31T02:28:08.244Z"
+    },
+    {
+      "keyword": "bamboo satellite garden",
+      "slug": "bamboo-satellite-garden",
+      "status": "empty",
+      "count": 0,
+      "updatedAt": "2026-12-31T02:28:08.233Z",
+      "emptyStreak": 11
     },
     {
       "keyword": "mango spacecraft",
