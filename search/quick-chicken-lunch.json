@@ -1,10 +1,10 @@
 {
   "videos": [],
-  "scanned": 0,
+  "scanned": 8,
   "hasMore": false,
   "source": "TikTok.com search · “quick chicken lunch” · collected by GitHub Actions",
   "keyword": "quick chicken lunch",
-  "fetchedAt": "2027-01-01T20:27:22.356Z",
+  "fetchedAt": "2027-01-02T08:24:33.371Z",
   "debug": {
     "keyword": "quick chicken lunch",
     "want": 120,
@@ -31,17 +31,23 @@
         "name": "hashtag",
         "url": "https://www.tiktok.com/tag/quickchickenlunch",
         "finalUrl": "https://www.tiktok.com/tag/quickchickenlunch",
-        "title": "TikTok - Make Your Day",
+        "title": "Couldn’t find this hashtag. Visit TikTok to discover more trending creators, hashtags, and sounds.",
         "scrollRounds": 6,
         "matchedAfter": 0,
         "error": null
       }
     ],
-    "apiHits": {},
+    "apiHits": {
+      "/api/explore/item_list/": {
+        "calls": 1,
+        "items": 8,
+        "source": "feed"
+      }
+    },
     "fromSearchEndpoints": 0,
     "loginWall": true,
     "captchaWall": false,
     "bodySnippet": "TikTok Search For You Shop Explore Following Short dramas LIVE Upload Profile More Log in Company Program Terms & Policies © 2027 TikTok Couldn't find this hashtag Looking for videos? Try browsing our trending creators, hashtags, and sounds. Log in"
   },
-  "emptyStreak": 15
+  "emptyStreak": 16
 }
